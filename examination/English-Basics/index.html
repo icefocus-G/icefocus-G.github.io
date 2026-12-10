@@ -6,9 +6,9 @@
 <title>英语基础 · 自考英语（二）00015 / 专升本 13000 全套教程</title>
 <meta name="description" content="自考英语（二）00015 / 专升本英语 13000 全套整理教程：总纲、语法、词汇、题型、写作、真题六个模块，单页切换。">
 <style>
-:root{--bg:#f5f7fb;--card:#fff;--ink:#1b2436;--ink2:#3d4a60;--muted:#6b7789;--line:#e3e8f2;
-  --brand:#1552d8;--bsoft:#eaf0ff;--teal:#0f7a6c;--tsoft:#e6f6f3;--warn:#a45a05;--wsoft:#fff7e6;
-  --red:#c0392b;--rsoft:#fdeeec;--navh:58px}
+:root{--bg:#f7f5f0;--card:#fffdf9;--ink:#3f3f3f;--ink2:#565656;--muted:#707070;--line:#e2dccf;
+  --brand:#761e1d;--bsoft:#f1eae0;--teal:#9a7646;--tsoft:#f6efe2;--warn:#8a6a2c;--wsoft:#faf2e4;
+  --red:#b73736;--rsoft:#fbeceb;--navh:58px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);
@@ -19,7 +19,7 @@ li{margin:4px 0}
 
 /* 顶部进度条 */
 #bar{position:fixed;top:0;left:0;height:3px;width:0;
-  background:linear-gradient(90deg,#1552d8,#0f7a6c);z-index:9999;transition:width .1s linear}
+  background:linear-gradient(90deg,#761e1d,#9a7646);z-index:9999;transition:width .1s linear}
 
 /* 顶部 Tab 栏 */
 .topbar{position:sticky;top:0;z-index:900;background:rgba(255,255,255,.94);
@@ -29,7 +29,7 @@ li{margin:4px 0}
 .brand{display:flex;align-items:baseline;gap:10px;flex:0 0 auto;min-width:0;white-space:nowrap}
 .brand b{font-size:16.5px;letter-spacing:.02em;color:var(--ink)}
 .brand em{font-style:normal;font-size:11.5px;color:var(--muted);letter-spacing:.04em}
-.brand .dot{width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,#1552d8,#0f7a6c);
+.brand .dot{width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,#761e1d,#9a7646);
   display:inline-block;align-self:center}
 .tabs{display:flex;align-items:stretch;gap:2px;overflow-x:auto;scrollbar-width:none;
   flex:1 1 auto;min-width:0;height:var(--navh)}
@@ -38,8 +38,8 @@ li{margin:4px 0}
   padding:0 13px;cursor:pointer;white-space:nowrap;position:relative;display:flex;
   align-items:center;gap:6px;border-bottom:3px solid transparent;transition:.16s}
 .tab b{font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.06em;
-  background:#f2f5fb;border-radius:5px;padding:1px 5px;transition:.16s}
-.tab:hover{color:var(--brand);background:#f7faff}
+  background:#f4f1e9;border-radius:5px;padding:1px 5px;transition:.16s}
+.tab:hover{color:var(--brand);background:#f7f5f0}
 .tab.on{color:var(--brand);font-weight:700;border-bottom-color:var(--brand)}
 .tab.on b{background:var(--bsoft);color:var(--brand)}
 .tb-hint{flex:0 0 auto;font-size:11.8px;color:var(--muted);letter-spacing:.04em}
@@ -47,8 +47,8 @@ li{margin:4px 0}
 /* 返回课程中心 */
 .back{display:inline-flex;align-items:center;gap:4px;flex:0 0 auto;font-size:12.6px;
   color:var(--ink2);border:1px solid var(--line);border-radius:8px;padding:5px 10px;
-  background:#fff;transition:.16s;white-space:nowrap}
-.back:hover{color:var(--brand);border-color:#b9cdf7;background:#f7faff}
+  background:#fffdf9;transition:.16s;white-space:nowrap}
+.back:hover{color:var(--brand);border-color:#d8ccb8;background:#f7f5f0}
 
 /* 面板 */
 .panel{display:none}
@@ -60,10 +60,10 @@ li{margin:4px 0}
 
 /* 返回顶部 */
 #gotop{position:fixed;right:22px;bottom:24px;width:42px;height:42px;border-radius:50%;
-  border:1px solid var(--line);background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;
+  border:1px solid var(--line);background:#fffdf9;color:var(--ink2);font-size:17px;cursor:pointer;
   box-shadow:0 2px 4px rgba(20,35,60,.06),0 10px 24px rgba(20,35,60,.10);
   display:none;z-index:800;transition:.18s}
-#gotop:hover{border-color:#b9cdf7;color:var(--brand);transform:translateY(-2px)}
+#gotop:hover{border-color:#d8ccb8;color:var(--brand);transform:translateY(-2px)}
 
 /* 页脚 */
 .pagefoot{max-width:1240px;margin:0 auto;padding:8px 30px 46px;color:var(--muted);
@@ -78,7 +78,7 @@ body.dense .panel .card h4{margin:14px 0 6px}
 @media(max-width:900px){
   /* 手机上把侧栏目录收成一个限高滚动块，免得占满一屏 */
   .panel aside{max-height:236px !important;overflow:auto !important;
-    background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 8px}
+    background:#fffdf9;border:1px solid var(--line);border-radius:12px;padding:10px 8px}
 }
 
 @media(max-width:760px){
@@ -97,59 +97,59 @@ body.dense .panel .card h4{margin:14px 0 6px}
 
 /* ===================== p00 · 总纲 ===================== */
 #p00 a{color:var(--brand);text-decoration:none}
-#p00 .hero{background:linear-gradient(135deg,#f0f5ff,#eef7f5 60%,#f7f9fc);border-bottom:1px solid var(--line);padding:40px 30px 28px}
+#p00 .hero{background:linear-gradient(135deg,#fcfaf4 0%,#f0ebdf 55%,#f7f5f0 100%);border-bottom:1px solid var(--line);padding:40px 30px 28px}
 #p00 .hero-in{max-width:1140px;margin:0 auto}
-#p00 .kicker{display:inline-block;font-size:12px;letter-spacing:.12em;color:var(--brand);background:#fff;border:1px solid #cfe0ff;border-radius:99px;padding:3px 11px;font-weight:600}
+#p00 .kicker{display:inline-block;font-size:12px;letter-spacing:.12em;color:var(--brand);background:#fffdf9;border:1px solid #ddd2c2;border-radius:99px;padding:3px 11px;font-weight:600}
 #p00 h1{font-size:27px;line-height:1.4;margin:12px 0 8px}
 #p00 .sub{color:var(--ink2);font-size:14.5px;max-width:880px;margin:0}
 #p00 .wrap{max-width:1140px;margin:0 auto;padding:24px 30px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:30px}
 #p00 aside{position:sticky;top:18px;align-self:start;max-height:calc(100vh - 36px);overflow:auto}
 #p00 aside p{margin:0 0 8px 10px;font-size:11.5px;letter-spacing:.12em;color:var(--muted);font-weight:700}
 #p00 aside a{display:block;padding:5px 10px;font-size:13.4px;color:var(--ink2);border-left:2px solid transparent;border-radius:0 6px 6px 0}
-#p00 aside a:hover{background:#eef3ff;color:var(--brand)}
+#p00 aside a:hover{background:#f0ebe2;color:var(--brand)}
 #p00 aside a.lv1{font-weight:700;color:var(--ink);margin-top:9px}
 #p00 aside a.lv2{padding-left:20px;font-size:12.8px;color:var(--muted)}
 #p00 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:18px;box-shadow:0 1px 2px rgba(20,35,60,.04),0 8px 22px rgba(20,35,60,.05)}
 #p00 .card>h2{margin:0 0 6px;font-size:20px;display:flex;align-items:center;gap:10px;scroll-margin-top:20px}
-#p00 .card>h2 .no{flex:0 0 auto;height:34px;min-width:34px;padding:0 8px;border-radius:10px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14.5px;font-weight:700}
-#p00 .card h3{font-size:15.6px;margin:18px 0 8px;padding-left:9px;border-left:3px solid #cfe0ff}
+#p00 .card>h2 .no{flex:0 0 auto;height:34px;min-width:34px;padding:0 8px;border-radius:10px;background:var(--brand);color:#fffdf9;display:flex;align-items:center;justify-content:center;font-size:14.5px;font-weight:700}
+#p00 .card h3{font-size:15.6px;margin:18px 0 8px;padding-left:9px;border-left:3px solid #ddd2c2}
 #p00 .card h3:first-of-type{margin-top:10px}
 #p00 .meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
-#p00 .meta span{font-size:12.5px;background:#f3f6fc;border:1px solid var(--line);border-radius:7px;padding:3px 9px;color:var(--ink2)}
+#p00 .meta span{font-size:12.5px;background:#f4f1e9;border:1px solid var(--line);border-radius:7px;padding:3px 9px;color:var(--ink2)}
 #p00 .meta b{color:var(--brand)}
-#p00 .rule{border-left:3px solid var(--brand);background:#fafbff;border-radius:0 9px 9px 0;padding:11px 15px;margin:11px 0}
+#p00 .rule{border-left:3px solid var(--brand);background:#faf7f1;border-radius:0 9px 9px 0;padding:11px 15px;margin:11px 0}
 #p00 .rule .rt{font-weight:700;font-size:14.4px;color:var(--brand);margin-bottom:3px}
-#p00 .rule.t{border-left-color:var(--teal);background:#f7fcfb}
+#p00 .rule.t{border-left-color:var(--teal);background:#f8f3e8}
 #p00 .rule.t .rt{color:var(--teal)}
-#p00 .tip{background:var(--wsoft);border:1px solid #f6e3bb;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#6b4a10}
+#p00 .tip{background:var(--wsoft);border:1px solid #e3cfa4;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7a5a14}
 #p00 .tip b{color:var(--warn)}
-#p00 .warn{background:var(--rsoft);border:1px solid #f5cfc9;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#8f2f22}
+#p00 .warn{background:var(--rsoft);border:1px solid #e8c9c6;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7c211f}
 #p00 .warn b{color:var(--red)}
-#p00 .ok{background:var(--tsoft);border:1px solid #bfe6df;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#0a5f54}
-#p00 table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.8px;background:#fff}
+#p00 .ok{background:var(--tsoft);border:1px solid #ddc9a2;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7d5f33}
+#p00 table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.8px;background:#fffdf9}
 #p00 th,#p00 td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
-#p00 th{background:#f4f7fd;font-weight:700;font-size:13.2px;color:#2a3a56}
-#p00 tbody tr:nth-child(even){background:#fbfcfe}
-#p00 td.en,#p00 th.en{font-family:Georgia,"Times New Roman",serif;color:#16233c}
-#p00 td.c{text-align:center;font-weight:700;color:#2a3a56}
-#p00 .mono{font-family:Consolas,Menlo,monospace;font-size:13.4px;color:#1a4f9c;background:#f1f6ff;border-radius:4px;padding:1px 5px}
+#p00 th{background:#f4f1e9;font-weight:700;font-size:13.2px;color:#4a4a4a}
+#p00 tbody tr:nth-child(even){background:#fffdf9}
+#p00 td.en,#p00 th.en{font-family:Georgia,"Times New Roman",serif;color:#3f3f3f}
+#p00 td.c{text-align:center;font-weight:700;color:#4a4a4a}
+#p00 .mono{font-family:Consolas,Menlo,monospace;font-size:13.4px;color:#5e1817;background:#f4f1e9;border-radius:4px;padding:1px 5px}
 #p00 ul,#p00 ol{margin:8px 0;padding-left:22px}
 #p00 li{margin:4px 0}
-#p00 .src{font-size:12.4px;color:#8b96a8;margin-top:6px}
+#p00 .src{font-size:12.4px;color:#707070;margin-top:6px}
 #p00 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:12px;margin:14px 0 4px}
-#p00 .tile{display:block;border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff;transition:.15s}
-#p00 .tile:hover{border-color:#bcd2ff;box-shadow:0 6px 18px rgba(21,82,216,.09);transform:translateY(-1px)}
+#p00 .tile{display:block;border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fffdf9;transition:.15s}
+#p00 .tile:hover{border-color:#d8ccb8;box-shadow:0 6px 18px rgba(21,82,216,.09);transform:translateY(-1px)}
 #p00 .tile .n{font-size:11.6px;letter-spacing:.1em;color:var(--brand);font-weight:700}
 #p00 .tile .t{font-size:16px;font-weight:700;color:var(--ink);margin:2px 0 4px}
 #p00 .tile .d{font-size:12.8px;color:var(--muted);line-height:1.65}
-#p00 .tile .f{font-size:11.8px;color:#8b96a8;margin-top:6px}
+#p00 .tile .f{font-size:11.8px;color:#707070;margin-top:6px}
 #p00 .flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
-#p00 .flow span{background:#f2f6fd;border:1px solid var(--line);border-radius:8px;padding:5px 11px;font-size:13.4px;font-weight:600;color:#243550}
-#p00 .flow i{color:#a8b3c4;font-style:normal}
+#p00 .flow span{background:#f4f1e9;border:1px solid var(--line);border-radius:8px;padding:5px 11px;font-size:13.4px;font-weight:600;color:#464646}
+#p00 .flow i{color:#a9a196;font-style:normal}
 #p00 footer{max-width:1140px;margin:0 auto;padding:0 30px 50px;color:var(--muted);font-size:12.6px}
 @media(max-width:900px){
 #p00 .wrap{grid-template-columns:1fr;padding:16px}
-#p00 aside{position:static;max-height:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px}
+#p00 aside{position:static;max-height:none;background:#fffdf9;border:1px solid var(--line);border-radius:12px;padding:10px}
 #p00 .hero{padding:24px 16px}
 #p00 h1{font-size:21px}
 #p00 .card{padding:16px 14px}
@@ -163,36 +163,36 @@ body.dense .panel .card h4{margin:14px 0 6px}
 }
 /* ===================== p01 · 语法 ===================== */
 #p01 a{color:var(--brand);text-decoration:none;}
-#p01 #bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#1552d8,#0f7a6c);z-index:60;transition:width .1s linear;}
-#p01 header.hero{background:linear-gradient(135deg,#f0f5ff 0%,#eef7f5 55%,#f7f9fc 100%);
+#p01 #bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#761e1d,#9a7646);z-index:60;transition:width .1s linear;}
+#p01 header.hero{background:linear-gradient(135deg,#fcfaf4 0%,#f0ebdf 55%,#f7f5f0 100%);
     border-bottom:1px solid var(--line);padding:44px 32px 32px;}
 #p01 .hero-in{max-width:1180px;margin:0 auto;}
 #p01 .kicker{display:inline-block;font-size:12.5px;letter-spacing:.14em;color:var(--brand);
-    background:#fff;border:1px solid #cfe0ff;border-radius:999px;padding:4px 12px;font-weight:600;}
+    background:#fffdf9;border:1px solid #ddd2c2;border-radius:999px;padding:4px 12px;font-weight:600;}
 #p01 h1{font-size:29px;line-height:1.4;margin:14px 0 8px;letter-spacing:-.3px;}
 #p01 .sub{color:var(--ink2);font-size:14.5px;max-width:820px;margin:0 0 20px;}
 #p01 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;}
-#p01 .chips a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 12px;
+#p01 .chips a{background:#fffdf9;border:1px solid var(--line);border-radius:10px;padding:7px 12px;
     font-size:13px;color:var(--ink2);box-shadow:0 1px 0 rgba(20,35,60,.03);}
-#p01 .chips a:hover{border-color:#b9cdf7;color:var(--brand);}
+#p01 .chips a:hover{border-color:#d8ccb8;color:var(--brand);}
 #p01 .chips b{color:var(--brand);margin-right:6px;font-weight:700;}
 #p01 .wrap{max-width:1180px;margin:0 auto;padding:26px 32px 90px;display:grid;
     grid-template-columns:248px minmax(0,1fr);gap:32px;}
 #p01 aside{position:sticky;top:22px;align-self:start;max-height:calc(100vh - 44px);overflow:auto;}
 #p01 aside .toc-title{font-size:12px;letter-spacing:.12em;color:var(--muted);font-weight:700;margin:0 0 10px 12px;}
 #p01 aside nav a{display:block;padding:5px 12px;border-left:2px solid transparent;color:var(--ink2);font-size:13.6px;border-radius:0 6px 6px 0;}
-#p01 aside nav a:hover{background:#eef3ff;color:var(--brand);}
+#p01 aside nav a:hover{background:#f0ebe2;color:var(--brand);}
 #p01 aside nav a.lv1{font-weight:700;color:var(--ink);margin-top:10px;font-size:14px;}
 #p01 aside nav a.lv2{padding-left:22px;font-size:13.2px;color:var(--muted);}
-#p01 aside nav a.on{border-left-color:var(--brand);background:#eef3ff;color:var(--brand);font-weight:600;}
+#p01 aside nav a.on{border-left-color:var(--brand);background:#f0ebe2;color:var(--brand);font-weight:600;}
 #p01 .tools{display:flex;gap:8px;margin:16px 0 0 10px;}
-#p01 .tools button{cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink2);
+#p01 .tools button{cursor:pointer;border:1px solid var(--line);background:#fffdf9;color:var(--ink2);
     border-radius:8px;padding:6px 11px;font-size:12.5px;font-family:inherit;}
-#p01 .tools button:hover{border-color:#b9cdf7;color:var(--brand);}
+#p01 .tools button:hover{border-color:#d8ccb8;color:var(--brand);}
 #p01 main{min-width:0;}
 #p01 section.lesson{margin-bottom:48px;scroll-margin-top:24px;}
 #p01 .lesson-head{display:flex;align-items:center;gap:14px;margin-bottom:6px;}
-#p01 .num{flex:0 0 auto;width:44px;height:44px;border-radius:12px;background:var(--brand);color:#fff;
+#p01 .num{flex:0 0 auto;width:44px;height:44px;border-radius:12px;background:var(--brand);color:#fffdf9;
     display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px;
     box-shadow:0 6px 16px rgba(21,82,216,.22);}
 #p01 .lesson-head h2{font-size:21px;margin:0;letter-spacing:-.2px;}
@@ -203,54 +203,54 @@ body.dense .panel .card h4{margin:14px 0 6px}
 #p01 .card > h3{margin:0 0 4px;font-size:17px;display:flex;align-items:center;gap:9px;scroll-margin-top:24px;}
 #p01 .card > h3 .tag{font-size:11.5px;font-weight:600;color:var(--brand);background:var(--brand-soft);
     border-radius:6px;padding:2px 8px;letter-spacing:.02em;}
-#p01 .card h4{font-size:14.6px;margin:20px 0 8px;color:var(--ink);padding-left:10px;border-left:3px solid #cfe0ff;}
+#p01 .card h4{font-size:14.6px;margin:20px 0 8px;color:var(--ink);padding-left:10px;border-left:3px solid #ddd2c2;}
 #p01 .card p{margin:8px 0;}
 #p01 .lead{color:var(--ink2);}
-#p01 .rule{border-left:3px solid var(--brand);background:#fafbff;border-radius:0 10px 10px 0;
+#p01 .rule{border-left:3px solid var(--brand);background:#faf7f1;border-radius:0 10px 10px 0;
     padding:12px 16px;margin:12px 0;}
 #p01 .rule .rt{font-weight:700;font-size:14.6px;color:var(--brand);margin-bottom:4px;}
-#p01 .rule.t{border-left-color:var(--teal);background:#f7fcfb;}
+#p01 .rule.t{border-left-color:var(--teal);background:#f8f3e8;}
 #p01 .rule.t .rt{color:var(--teal);}
-#p01 .ex{margin:9px 0 9px 2px;padding-left:12px;border-left:2px dotted #d7deeb;color:var(--ink2);font-size:14.4px;}
-#p01 .ex .en{font-family:Georgia,"Times New Roman",serif;color:#16233c;font-size:15px;letter-spacing:.1px;}
+#p01 .ex{margin:9px 0 9px 2px;padding-left:12px;border-left:2px dotted #e0d8c9;color:var(--ink2);font-size:14.4px;}
+#p01 .ex .en{font-family:Georgia,"Times New Roman",serif;color:#3f3f3f;font-size:15px;letter-spacing:.1px;}
 #p01 .ex .cn{color:var(--muted);font-size:13.4px;display:block;margin-top:1px;}
-#p01 .exam{background:#f7f9ff;border:1px solid #dfe7fb;border-radius:12px;padding:14px 16px;margin:14px 0;position:relative;}
-#p01 .exam::after{content:"真题";position:absolute;right:12px;top:-10px;background:var(--brand);color:#fff;
+#p01 .exam{background:#f7f9ff;border:1px solid #e3dbcd;border-radius:12px;padding:14px 16px;margin:14px 0;position:relative;}
+#p01 .exam::after{content:"真题";position:absolute;right:12px;top:-10px;background:var(--brand);color:#fffdf9;
     font-size:11px;padding:2px 8px;border-radius:999px;letter-spacing:.04em;}
 #p01 .exam p{margin:6px 0;}
-#p01 .exam .q{font-family:Georgia,"Times New Roman",serif;font-size:14.6px;color:#16233c;}
-#p01 .ans{background:var(--teal-soft);color:#0a5f54;font-weight:700;border-radius:4px;padding:1px 6px;
-    font-family:Consolas,Menlo,monospace;font-size:14px;border:1px solid #bfe6df;}
-#p01 .ans.blank{background:#fdf0ee;color:#a33a2b;border-color:#f3cdc6;font-weight:600;}
-#p01 .ok{background:var(--teal-soft);border:1px solid #bfe6df;border-radius:10px;padding:12px 16px;margin:14px 0;font-size:14.2px;color:#0a5f54}
-#p01 .tip{background:var(--warn-soft);border:1px solid #f6e3bb;border-radius:10px;padding:12px 16px;margin:14px 0;
-    font-size:14.2px;color:#6b4a10;}
+#p01 .exam .q{font-family:Georgia,"Times New Roman",serif;font-size:14.6px;color:#3f3f3f;}
+#p01 .ans{background:var(--teal-soft);color:#7d5f33;font-weight:700;border-radius:4px;padding:1px 6px;
+    font-family:Consolas,Menlo,monospace;font-size:14px;border:1px solid #ddc9a2;}
+#p01 .ans.blank{background:#fbeceb;color:#a82f2e;border-color:#e8c9c6;font-weight:600;}
+#p01 .ok{background:var(--teal-soft);border:1px solid #ddc9a2;border-radius:10px;padding:12px 16px;margin:14px 0;font-size:14.2px;color:#7d5f33}
+#p01 .tip{background:var(--warn-soft);border:1px solid #e3cfa4;border-radius:10px;padding:12px 16px;margin:14px 0;
+    font-size:14.2px;color:#7a5a14;}
 #p01 .tip b{color:var(--warn);}
-#p01 .warnbox{background:var(--red-soft);border:1px solid #f5cfc9;border-radius:10px;padding:12px 16px;margin:14px 0;
-    font-size:14.2px;color:#8c2f22;}
+#p01 .warnbox{background:var(--red-soft);border:1px solid #e8c9c6;border-radius:10px;padding:12px 16px;margin:14px 0;
+    font-size:14.2px;color:#7c211f;}
 #p01 .warnbox b{color:var(--red);}
-#p01 table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;background:#fff;}
+#p01 table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;background:#fffdf9;}
 #p01 th,#p01 td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top;}
-#p01 th{background:#f4f7fd;font-weight:700;font-size:13.6px;color:#2a3a56;}
-#p01 tbody tr:nth-child(even){background:#fbfcfe;}
-#p01 td.en,#p01 th.en{font-family:Georgia,"Times New Roman",serif;color:#16233c;}
+#p01 th{background:#f4f1e9;font-weight:700;font-size:13.6px;color:#4a4a4a;}
+#p01 tbody tr:nth-child(even){background:#fffdf9;}
+#p01 td.en,#p01 th.en{font-family:Georgia,"Times New Roman",serif;color:#3f3f3f;}
 #p01 td.c,#p01 th.c{text-align:center;}
-#p01 .mono{font-family:Consolas,Menlo,monospace;font-size:13.6px;color:#1a4f9c;background:#f1f6ff;border-radius:4px;padding:1px 5px;}
+#p01 .mono{font-family:Consolas,Menlo,monospace;font-size:13.6px;color:#5e1817;background:#f4f1e9;border-radius:4px;padding:1px 5px;}
 #p01 ul,#p01 ol{margin:8px 0;padding-left:22px;}
 #p01 li{margin:4px 0;}
 #p01 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
 #p01 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
-#p01 .mini{background:#f8fafd;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:13.8px;}
+#p01 .mini{background:#f7f5f0;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:13.8px;}
 #p01 .mini b{display:block;color:var(--brand);margin-bottom:4px;font-size:13.4px;}
-#p01 .formula{font-family:Consolas,Menlo,monospace;font-size:14px;background:#f3f6fc;border:1px dashed #cdd9ee;
-    border-radius:8px;padding:9px 13px;display:inline-block;margin:6px 0;color:#1a3f7a;}
-#p01 .src{font-size:12.6px;color:#8b96a8;margin-top:6px;}
+#p01 .formula{font-family:Consolas,Menlo,monospace;font-size:14px;background:#f4f1e9;border:1px dashed #e0d8c9;
+    border-radius:8px;padding:9px 13px;display:inline-block;margin:6px 0;color:#5e1817;}
+#p01 .src{font-size:12.6px;color:#707070;margin-top:6px;}
 #p01 footer{max-width:1180px;margin:0 auto;padding:0 32px 60px;color:var(--muted);font-size:12.8px;}
 #p01 #top{position:fixed;right:22px;bottom:22px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);
-    background:#fff;color:var(--ink2);cursor:pointer;box-shadow:var(--shadow);display:none;font-size:16px;z-index:50;}
+    background:#fffdf9;color:var(--ink2);cursor:pointer;box-shadow:var(--shadow);display:none;font-size:16px;z-index:50;}
 @media (max-width:920px){
 #p01 .wrap{grid-template-columns:1fr;padding:20px 16px 70px;}
-#p01 aside{position:static;max-height:none;order:-1;background:#fff;border:1px solid var(--line);
+#p01 aside{position:static;max-height:none;order:-1;background:#fffdf9;border:1px solid var(--line);
       border-radius:12px;padding:12px;box-shadow:var(--shadow);}
 #p01 header.hero{padding:28px 18px 22px;}
 #p01 h1{font-size:23px;}
@@ -267,59 +267,59 @@ body.dense .panel .card h4{margin:14px 0 6px}
 }
 /* ===================== p02 · 词汇 ===================== */
 #p02 a{color:var(--brand);text-decoration:none}
-#p02 .hero{background:linear-gradient(135deg,#f0f5ff,#eef7f5 60%,#f7f9fc);border-bottom:1px solid var(--line);padding:38px 30px 26px}
+#p02 .hero{background:linear-gradient(135deg,#fcfaf4 0%,#f0ebdf 55%,#f7f5f0 100%);border-bottom:1px solid var(--line);padding:38px 30px 26px}
 #p02 .hero-in{max-width:1120px;margin:0 auto}
-#p02 .kicker{display:inline-block;font-size:12px;letter-spacing:.12em;color:var(--brand);background:#fff;border:1px solid #cfe0ff;border-radius:99px;padding:3px 11px;font-weight:600}
+#p02 .kicker{display:inline-block;font-size:12px;letter-spacing:.12em;color:var(--brand);background:#fffdf9;border:1px solid #ddd2c2;border-radius:99px;padding:3px 11px;font-weight:600}
 #p02 h1{font-size:26px;line-height:1.4;margin:12px 0 8px}
 #p02 .sub{color:var(--ink2);font-size:14.5px;max-width:850px;margin:0}
 #p02 .wrap{max-width:1120px;margin:0 auto;padding:24px 30px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:30px}
 #p02 aside{position:sticky;top:18px;align-self:start;max-height:calc(100vh - 36px);overflow:auto}
 #p02 aside p{margin:0 0 8px 10px;font-size:11.5px;letter-spacing:.12em;color:var(--muted);font-weight:700}
 #p02 aside a{display:block;padding:5px 10px;font-size:13.4px;color:var(--ink2);border-left:2px solid transparent;border-radius:0 6px 6px 0}
-#p02 aside a:hover{background:#eef3ff;color:var(--brand)}
+#p02 aside a:hover{background:#f0ebe2;color:var(--brand)}
 #p02 aside a.lv1{font-weight:700;color:var(--ink);margin-top:9px}
 #p02 aside a.lv2{padding-left:20px;font-size:12.8px;color:var(--muted)}
 #p02 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:18px;box-shadow:0 1px 2px rgba(20,35,60,.04),0 8px 22px rgba(20,35,60,.05)}
 #p02 .card>h2{margin:0 0 6px;font-size:20px;display:flex;align-items:center;gap:10px;scroll-margin-top:20px}
-#p02 .card>h2 .no{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700}
-#p02 .card h3{font-size:15.6px;margin:18px 0 8px;padding-left:9px;border-left:3px solid #cfe0ff}
+#p02 .card>h2 .no{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fffdf9;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700}
+#p02 .card h3{font-size:15.6px;margin:18px 0 8px;padding-left:9px;border-left:3px solid #ddd2c2}
 #p02 .card h3:first-of-type{margin-top:10px}
 #p02 .meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
-#p02 .meta span{font-size:12.5px;background:#f3f6fc;border:1px solid var(--line);border-radius:7px;padding:3px 9px;color:var(--ink2)}
+#p02 .meta span{font-size:12.5px;background:#f4f1e9;border:1px solid var(--line);border-radius:7px;padding:3px 9px;color:var(--ink2)}
 #p02 .meta b{color:var(--brand)}
-#p02 .rule{border-left:3px solid var(--brand);background:#fafbff;border-radius:0 9px 9px 0;padding:11px 15px;margin:11px 0}
+#p02 .rule{border-left:3px solid var(--brand);background:#faf7f1;border-radius:0 9px 9px 0;padding:11px 15px;margin:11px 0}
 #p02 .rule .rt{font-weight:700;font-size:14.4px;color:var(--brand);margin-bottom:3px}
-#p02 .rule.t{border-left-color:var(--teal);background:#f7fcfb}
+#p02 .rule.t{border-left-color:var(--teal);background:#f8f3e8}
 #p02 .rule.t .rt{color:var(--teal)}
-#p02 .ex{margin:8px 0;padding-left:11px;border-left:2px dotted #d7deeb;font-size:14.3px;color:var(--ink2)}
-#p02 .ex .en{font-family:Georgia,"Times New Roman",serif;color:#16233c;font-size:14.8px}
+#p02 .ex{margin:8px 0;padding-left:11px;border-left:2px dotted #e0d8c9;font-size:14.3px;color:var(--ink2)}
+#p02 .ex .en{font-family:Georgia,"Times New Roman",serif;color:#3f3f3f;font-size:14.8px}
 #p02 .ex .cn{display:block;color:var(--muted);font-size:13.2px}
-#p02 .tip{background:var(--wsoft);border:1px solid #f6e3bb;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#6b4a10}
+#p02 .tip{background:var(--wsoft);border:1px solid #e3cfa4;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7a5a14}
 #p02 .tip b{color:var(--warn)}
-#p02 .warn{background:var(--rsoft);border:1px solid #f5cfc9;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#8c2f22}
+#p02 .warn{background:var(--rsoft);border:1px solid #e8c9c6;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7c211f}
 #p02 .warn b{color:var(--red)}
-#p02 .ok{background:var(--tsoft);border:1px solid #bfe6df;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#0a5f54}
-#p02 table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.8px;background:#fff}
+#p02 .ok{background:var(--tsoft);border:1px solid #ddc9a2;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7d5f33}
+#p02 table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.8px;background:#fffdf9}
 #p02 th,#p02 td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
-#p02 th{background:#f4f7fd;font-weight:700;font-size:13.2px;color:#2a3a56}
-#p02 tbody tr:nth-child(even){background:#fbfcfe}
-#p02 td.en,#p02 th.en{font-family:Georgia,"Times New Roman",serif;color:#16233c}
-#p02 .mono{font-family:Consolas,Menlo,monospace;font-size:13.4px;color:#1a4f9c;background:#f1f6ff;border-radius:4px;padding:1px 5px}
+#p02 th{background:#f4f1e9;font-weight:700;font-size:13.2px;color:#4a4a4a}
+#p02 tbody tr:nth-child(even){background:#fffdf9}
+#p02 td.en,#p02 th.en{font-family:Georgia,"Times New Roman",serif;color:#3f3f3f}
+#p02 .mono{font-family:Consolas,Menlo,monospace;font-size:13.4px;color:#5e1817;background:#f4f1e9;border-radius:4px;padding:1px 5px}
 #p02 .steps{counter-reset:s;list-style:none;padding:0;margin:10px 0}
-#p02 .steps li{counter-increment:s;position:relative;padding:6px 0 6px 34px;border-bottom:1px dashed #eef1f7}
+#p02 .steps li{counter-increment:s;position:relative;padding:6px 0 6px 34px;border-bottom:1px dashed #f0ebdf}
 #p02 .steps li:last-child{border-bottom:0}
 #p02 .steps li::before{content:counter(s);position:absolute;left:0;top:6px;width:22px;height:22px;border-radius:50%;background:var(--bsoft);color:var(--brand);font-size:12.5px;font-weight:700;display:flex;align-items:center;justify-content:center}
 #p02 ul,#p02 ol{margin:8px 0;padding-left:22px}
 #p02 li{margin:4px 0}
-#p02 .src{font-size:12.4px;color:#8b96a8;margin-top:6px}
+#p02 .src{font-size:12.4px;color:#707070;margin-top:6px}
 #p02 .wt{display:grid;grid-template-columns:repeat(auto-fill,minmax(146px,1fr));gap:6px;margin:10px 0}
-#p02 .wt span{font-size:13px;background:#f7f9fd;border:1px solid var(--line);border-radius:6px;padding:3px 8px}
-#p02 .wt span b{font-family:Georgia,serif;color:#16233c}
+#p02 .wt span{font-size:13px;background:#f6f3ec;border:1px solid var(--line);border-radius:6px;padding:3px 8px}
+#p02 .wt span b{font-family:Georgia,serif;color:#3f3f3f}
 #p02 .wt span i{font-style:normal;color:var(--muted);font-size:11.6px;margin-left:4px}
 #p02 footer{max-width:1120px;margin:0 auto;padding:0 30px 50px;color:var(--muted);font-size:12.6px}
 @media(max-width:900px){
 #p02 .wrap{grid-template-columns:1fr;padding:16px}
-#p02 aside{position:static;max-height:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px}
+#p02 aside{position:static;max-height:none;background:#fffdf9;border:1px solid var(--line);border-radius:12px;padding:10px}
 #p02 .hero{padding:24px 16px}
 #p02 h1{font-size:21px}
 #p02 .card{padding:16px 14px}
@@ -332,56 +332,56 @@ body.dense .panel .card h4{margin:14px 0 6px}
 }
 /* ===================== p03 · 题型 ===================== */
 #p03 a{color:var(--brand);text-decoration:none}
-#p03 .hero{background:linear-gradient(135deg,#f0f5ff,#eef7f5 60%,#f7f9fc);border-bottom:1px solid var(--line);padding:38px 30px 26px}
+#p03 .hero{background:linear-gradient(135deg,#fcfaf4 0%,#f0ebdf 55%,#f7f5f0 100%);border-bottom:1px solid var(--line);padding:38px 30px 26px}
 #p03 .hero-in{max-width:1120px;margin:0 auto}
-#p03 .kicker{display:inline-block;font-size:12px;letter-spacing:.12em;color:var(--brand);background:#fff;border:1px solid #cfe0ff;border-radius:99px;padding:3px 11px;font-weight:600}
+#p03 .kicker{display:inline-block;font-size:12px;letter-spacing:.12em;color:var(--brand);background:#fffdf9;border:1px solid #ddd2c2;border-radius:99px;padding:3px 11px;font-weight:600}
 #p03 h1{font-size:26px;line-height:1.4;margin:12px 0 8px}
 #p03 .sub{color:var(--ink2);font-size:14.5px;max-width:850px;margin:0}
 #p03 .wrap{max-width:1120px;margin:0 auto;padding:24px 30px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:30px}
 #p03 aside{position:sticky;top:18px;align-self:start;max-height:calc(100vh - 36px);overflow:auto}
 #p03 aside p{margin:0 0 8px 10px;font-size:11.5px;letter-spacing:.12em;color:var(--muted);font-weight:700}
 #p03 aside a{display:block;padding:5px 10px;font-size:13.4px;color:var(--ink2);border-left:2px solid transparent;border-radius:0 6px 6px 0}
-#p03 aside a:hover{background:#eef3ff;color:var(--brand)}
+#p03 aside a:hover{background:#f0ebe2;color:var(--brand)}
 #p03 aside a.lv1{font-weight:700;color:var(--ink);margin-top:9px}
 #p03 aside a.lv2{padding-left:20px;font-size:12.8px;color:var(--muted)}
 #p03 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:18px;box-shadow:0 1px 2px rgba(20,35,60,.04),0 8px 22px rgba(20,35,60,.05)}
 #p03 .card>h2{margin:0 0 6px;font-size:20px;display:flex;align-items:center;gap:10px;scroll-margin-top:20px}
-#p03 .card>h2 .no{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700}
-#p03 .card h3{font-size:15.6px;margin:18px 0 8px;padding-left:9px;border-left:3px solid #cfe0ff}
+#p03 .card>h2 .no{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fffdf9;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700}
+#p03 .card h3{font-size:15.6px;margin:18px 0 8px;padding-left:9px;border-left:3px solid #ddd2c2}
 #p03 .nw{white-space:nowrap}
 #p03 .card h3:first-of-type{margin-top:10px}
 #p03 .meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
-#p03 .meta span{font-size:12.5px;background:#f3f6fc;border:1px solid var(--line);border-radius:7px;padding:3px 9px;color:var(--ink2)}
+#p03 .meta span{font-size:12.5px;background:#f4f1e9;border:1px solid var(--line);border-radius:7px;padding:3px 9px;color:var(--ink2)}
 #p03 .meta b{color:var(--brand)}
-#p03 .rule{border-left:3px solid var(--brand);background:#fafbff;border-radius:0 9px 9px 0;padding:11px 15px;margin:11px 0}
+#p03 .rule{border-left:3px solid var(--brand);background:#faf7f1;border-radius:0 9px 9px 0;padding:11px 15px;margin:11px 0}
 #p03 .rule .rt{font-weight:700;font-size:14.4px;color:var(--brand);margin-bottom:3px}
-#p03 .rule.t{border-left-color:var(--teal);background:#f7fcfb}
+#p03 .rule.t{border-left-color:var(--teal);background:#f8f3e8}
 #p03 .rule.t .rt{color:var(--teal)}
-#p03 .ex{margin:8px 0;padding-left:11px;border-left:2px dotted #d7deeb;font-size:14.3px;color:var(--ink2)}
-#p03 .ex .en{font-family:Georgia,"Times New Roman",serif;color:#16233c;font-size:14.8px}
+#p03 .ex{margin:8px 0;padding-left:11px;border-left:2px dotted #e0d8c9;font-size:14.3px;color:var(--ink2)}
+#p03 .ex .en{font-family:Georgia,"Times New Roman",serif;color:#3f3f3f;font-size:14.8px}
 #p03 .ex .cn{display:block;color:var(--muted);font-size:13.2px}
-#p03 .tip{background:var(--wsoft);border:1px solid #f6e3bb;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#6b4a10}
+#p03 .tip{background:var(--wsoft);border:1px solid #e3cfa4;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7a5a14}
 #p03 .tip b{color:var(--warn)}
-#p03 .warn{background:var(--rsoft);border:1px solid #f5cfc9;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#8c2f22}
+#p03 .warn{background:var(--rsoft);border:1px solid #e8c9c6;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7c211f}
 #p03 .warn b{color:var(--red)}
-#p03 .ok{background:var(--tsoft);border:1px solid #bfe6df;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#0a5f54}
-#p03 table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.8px;background:#fff}
+#p03 .ok{background:var(--tsoft);border:1px solid #ddc9a2;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7d5f33}
+#p03 table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.8px;background:#fffdf9}
 #p03 th,#p03 td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
-#p03 th{background:#f4f7fd;font-weight:700;font-size:13.2px;color:#2a3a56}
-#p03 tbody tr:nth-child(even){background:#fbfcfe}
-#p03 td.en,#p03 th.en{font-family:Georgia,"Times New Roman",serif;color:#16233c}
-#p03 .mono{font-family:Consolas,Menlo,monospace;font-size:13.4px;color:#1a4f9c;background:#f1f6ff;border-radius:4px;padding:1px 5px}
+#p03 th{background:#f4f1e9;font-weight:700;font-size:13.2px;color:#4a4a4a}
+#p03 tbody tr:nth-child(even){background:#fffdf9}
+#p03 td.en,#p03 th.en{font-family:Georgia,"Times New Roman",serif;color:#3f3f3f}
+#p03 .mono{font-family:Consolas,Menlo,monospace;font-size:13.4px;color:#5e1817;background:#f4f1e9;border-radius:4px;padding:1px 5px}
 #p03 .steps{counter-reset:s;list-style:none;padding:0;margin:10px 0}
-#p03 .steps li{counter-increment:s;position:relative;padding:6px 0 6px 34px;border-bottom:1px dashed #eef1f7}
+#p03 .steps li{counter-increment:s;position:relative;padding:6px 0 6px 34px;border-bottom:1px dashed #f0ebdf}
 #p03 .steps li:last-child{border-bottom:0}
 #p03 .steps li::before{content:counter(s);position:absolute;left:0;top:6px;width:22px;height:22px;border-radius:50%;background:var(--bsoft);color:var(--brand);font-size:12.5px;font-weight:700;display:flex;align-items:center;justify-content:center}
 #p03 ul,#p03 ol{margin:8px 0;padding-left:22px}
 #p03 li{margin:4px 0}
-#p03 .src{font-size:12.4px;color:#8b96a8;margin-top:6px}
+#p03 .src{font-size:12.4px;color:#707070;margin-top:6px}
 #p03 footer{max-width:1120px;margin:0 auto;padding:0 30px 50px;color:var(--muted);font-size:12.6px}
 @media(max-width:900px){
 #p03 .wrap{grid-template-columns:1fr;padding:16px}
-#p03 aside{position:static;max-height:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px}
+#p03 aside{position:static;max-height:none;background:#fffdf9;border:1px solid var(--line);border-radius:12px;padding:10px}
 #p03 .hero{padding:24px 16px}
 #p03 h1{font-size:21px}
 #p03 .card{padding:16px 14px}
@@ -394,62 +394,62 @@ body.dense .panel .card h4{margin:14px 0 6px}
 }
 /* ===================== p04 · 写作 ===================== */
 #p04 a{color:var(--brand);text-decoration:none}
-#p04 .hero{background:linear-gradient(135deg,#f0f5ff,#eef7f5 60%,#f7f9fc);border-bottom:1px solid var(--line);padding:38px 30px 26px}
+#p04 .hero{background:linear-gradient(135deg,#fcfaf4 0%,#f0ebdf 55%,#f7f5f0 100%);border-bottom:1px solid var(--line);padding:38px 30px 26px}
 #p04 .hero-in{max-width:1120px;margin:0 auto}
-#p04 .kicker{display:inline-block;font-size:12px;letter-spacing:.12em;color:var(--brand);background:#fff;border:1px solid #cfe0ff;border-radius:99px;padding:3px 11px;font-weight:600}
+#p04 .kicker{display:inline-block;font-size:12px;letter-spacing:.12em;color:var(--brand);background:#fffdf9;border:1px solid #ddd2c2;border-radius:99px;padding:3px 11px;font-weight:600}
 #p04 h1{font-size:26px;line-height:1.4;margin:12px 0 8px}
 #p04 .sub{color:var(--ink2);font-size:14.5px;max-width:850px;margin:0}
 #p04 .wrap{max-width:1120px;margin:0 auto;padding:24px 30px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:30px}
 #p04 aside{position:sticky;top:18px;align-self:start;max-height:calc(100vh - 36px);overflow:auto}
 #p04 aside p{margin:0 0 8px 10px;font-size:11.5px;letter-spacing:.12em;color:var(--muted);font-weight:700}
 #p04 aside a{display:block;padding:5px 10px;font-size:13.4px;color:var(--ink2);border-left:2px solid transparent;border-radius:0 6px 6px 0}
-#p04 aside a:hover{background:#eef3ff;color:var(--brand)}
+#p04 aside a:hover{background:#f0ebe2;color:var(--brand)}
 #p04 aside a.lv1{font-weight:700;color:var(--ink);margin-top:9px}
 #p04 aside a.lv2{padding-left:20px;font-size:12.8px;color:var(--muted)}
 #p04 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:18px;box-shadow:0 1px 2px rgba(20,35,60,.04),0 8px 22px rgba(20,35,60,.05)}
 #p04 .card>h2{margin:0 0 6px;font-size:20px;display:flex;align-items:center;gap:10px;scroll-margin-top:20px}
-#p04 .card>h2 .no{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700}
-#p04 .card h3{font-size:15.6px;margin:18px 0 8px;padding-left:9px;border-left:3px solid #cfe0ff}
+#p04 .card>h2 .no{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fffdf9;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700}
+#p04 .card h3{font-size:15.6px;margin:18px 0 8px;padding-left:9px;border-left:3px solid #ddd2c2}
 #p04 .card h3:first-of-type{margin-top:10px}
-#p04 .card h4{font-size:14.4px;margin:14px 0 6px;color:#2a3a56;font-weight:700;padding:4px 10px;background:#f4f7fd;border-radius:6px}
+#p04 .card h4{font-size:14.4px;margin:14px 0 6px;color:#4a4a4a;font-weight:700;padding:4px 10px;background:#f4f1e9;border-radius:6px}
 #p04 .meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
-#p04 .meta span{font-size:12.5px;background:#f3f6fc;border:1px solid var(--line);border-radius:7px;padding:3px 9px;color:var(--ink2)}
+#p04 .meta span{font-size:12.5px;background:#f4f1e9;border:1px solid var(--line);border-radius:7px;padding:3px 9px;color:var(--ink2)}
 #p04 .meta b{color:var(--brand)}
-#p04 .rule{border-left:3px solid var(--brand);background:#fafbff;border-radius:0 9px 9px 0;padding:11px 15px;margin:11px 0}
+#p04 .rule{border-left:3px solid var(--brand);background:#faf7f1;border-radius:0 9px 9px 0;padding:11px 15px;margin:11px 0}
 #p04 .rule .rt{font-weight:700;font-size:14.4px;color:var(--brand);margin-bottom:3px}
-#p04 .rule.t{border-left-color:var(--teal);background:#f7fcfb}
+#p04 .rule.t{border-left-color:var(--teal);background:#f8f3e8}
 #p04 .rule.t .rt{color:var(--teal)}
-#p04 .ex{margin:8px 0;padding-left:11px;border-left:2px dotted #d7deeb;font-size:14.3px;color:var(--ink2)}
-#p04 .ex .en{font-family:Georgia,"Times New Roman",serif;color:#16233c;font-size:14.8px}
+#p04 .ex{margin:8px 0;padding-left:11px;border-left:2px dotted #e0d8c9;font-size:14.3px;color:var(--ink2)}
+#p04 .ex .en{font-family:Georgia,"Times New Roman",serif;color:#3f3f3f;font-size:14.8px}
 #p04 .ex .cn{display:block;color:var(--muted);font-size:13.2px}
-#p04 .tip{background:var(--wsoft);border:1px solid #f6e3bb;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#6b4a10}
+#p04 .tip{background:var(--wsoft);border:1px solid #e3cfa4;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7a5a14}
 #p04 .tip b{color:var(--warn)}
-#p04 .warn{background:var(--rsoft);border:1px solid #f5cfc9;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#8c2f22}
+#p04 .warn{background:var(--rsoft);border:1px solid #e8c9c6;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7c211f}
 #p04 .warn b{color:var(--red)}
-#p04 .ok{background:var(--tsoft);border:1px solid #bfe6df;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#0a5f54}
-#p04 table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.8px;background:#fff}
+#p04 .ok{background:var(--tsoft);border:1px solid #ddc9a2;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7d5f33}
+#p04 table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.8px;background:#fffdf9}
 #p04 th,#p04 td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
-#p04 th{background:#f4f7fd;font-weight:700;font-size:13.2px;color:#2a3a56}
-#p04 tbody tr:nth-child(even){background:#fbfcfe}
-#p04 td.en,#p04 th.en{font-family:Georgia,"Times New Roman",serif;color:#16233c}
-#p04 td.c{text-align:center;font-weight:700;color:#2a3a56}
-#p04 .mono{font-family:Consolas,Menlo,monospace;font-size:13.4px;color:#1a4f9c;background:#f1f6ff;border-radius:4px;padding:1px 5px}
+#p04 th{background:#f4f1e9;font-weight:700;font-size:13.2px;color:#4a4a4a}
+#p04 tbody tr:nth-child(even){background:#fffdf9}
+#p04 td.en,#p04 th.en{font-family:Georgia,"Times New Roman",serif;color:#3f3f3f}
+#p04 td.c{text-align:center;font-weight:700;color:#4a4a4a}
+#p04 .mono{font-family:Consolas,Menlo,monospace;font-size:13.4px;color:#5e1817;background:#f4f1e9;border-radius:4px;padding:1px 5px}
 #p04 .steps{counter-reset:s;list-style:none;padding:0;margin:10px 0}
-#p04 .steps li{counter-increment:s;position:relative;padding:6px 0 6px 34px;border-bottom:1px dashed #eef1f7}
+#p04 .steps li{counter-increment:s;position:relative;padding:6px 0 6px 34px;border-bottom:1px dashed #f0ebdf}
 #p04 .steps li:last-child{border-bottom:0}
 #p04 .steps li::before{content:counter(s);position:absolute;left:0;top:6px;width:22px;height:22px;border-radius:50%;background:var(--bsoft);color:var(--brand);font-size:12.5px;font-weight:700;display:flex;align-items:center;justify-content:center}
 #p04 ul,#p04 ol{margin:8px 0;padding-left:22px}
 #p04 li{margin:4px 0}
-#p04 .src{font-size:12.4px;color:#8b96a8;margin-top:6px}
-#p04 .essay{background:#fbfcfe;border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:10px 0;font-family:Georgia,"Times New Roman",serif;font-size:14.4px;line-height:1.95;color:#16233c}
+#p04 .src{font-size:12.4px;color:#707070;margin-top:6px}
+#p04 .essay{background:#fffdf9;border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:10px 0;font-family:Georgia,"Times New Roman",serif;font-size:14.4px;line-height:1.95;color:#3f3f3f}
 #p04 .essay em{font-style:normal;background:#e8f3ff;border-radius:3px;padding:0 2px}
-#p04 .pat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:9px 0}
+#p04 .pat{background:#fffdf9;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:9px 0}
 #p04 .pat .h{font-weight:700;font-size:14px;color:var(--brand);margin-bottom:4px}
-#p04 .pat code{font-family:Georgia,serif;font-size:14.2px;color:#16233c;background:#f6f8fd;border-radius:4px;padding:1px 4px}
+#p04 .pat code{font-family:Georgia,serif;font-size:14.2px;color:#3f3f3f;background:#f6f3ec;border-radius:4px;padding:1px 4px}
 #p04 footer{max-width:1120px;margin:0 auto;padding:0 30px 50px;color:var(--muted);font-size:12.6px}
 @media(max-width:900px){
 #p04 .wrap{grid-template-columns:1fr;padding:16px}
-#p04 aside{position:static;max-height:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px}
+#p04 aside{position:static;max-height:none;background:#fffdf9;border:1px solid var(--line);border-radius:12px;padding:10px}
 #p04 .hero{padding:24px 16px}
 #p04 h1{font-size:21px}
 #p04 .card{padding:16px 14px}
@@ -462,58 +462,58 @@ body.dense .panel .card h4{margin:14px 0 6px}
 }
 /* ===================== p05 · 真题 ===================== */
 #p05 a{color:var(--brand);text-decoration:none}
-#p05 .hero{background:linear-gradient(135deg,#f0f5ff,#eef7f5 60%,#f7f9fc);border-bottom:1px solid var(--line);padding:38px 30px 26px}
+#p05 .hero{background:linear-gradient(135deg,#fcfaf4 0%,#f0ebdf 55%,#f7f5f0 100%);border-bottom:1px solid var(--line);padding:38px 30px 26px}
 #p05 .hero-in{max-width:1120px;margin:0 auto}
-#p05 .kicker{display:inline-block;font-size:12px;letter-spacing:.12em;color:var(--brand);background:#fff;border:1px solid #cfe0ff;border-radius:99px;padding:3px 11px;font-weight:600}
+#p05 .kicker{display:inline-block;font-size:12px;letter-spacing:.12em;color:var(--brand);background:#fffdf9;border:1px solid #ddd2c2;border-radius:99px;padding:3px 11px;font-weight:600}
 #p05 h1{font-size:26px;line-height:1.4;margin:12px 0 8px}
 #p05 .sub{color:var(--ink2);font-size:14.5px;max-width:850px;margin:0}
 #p05 .wrap{max-width:1120px;margin:0 auto;padding:24px 30px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:30px}
 #p05 aside{position:sticky;top:18px;align-self:start;max-height:calc(100vh - 36px);overflow:auto}
 #p05 aside p{margin:0 0 8px 10px;font-size:11.5px;letter-spacing:.12em;color:var(--muted);font-weight:700}
 #p05 aside a{display:block;padding:5px 10px;font-size:13.4px;color:var(--ink2);border-left:2px solid transparent;border-radius:0 6px 6px 0}
-#p05 aside a:hover{background:#eef3ff;color:var(--brand)}
+#p05 aside a:hover{background:#f0ebe2;color:var(--brand)}
 #p05 aside a.lv1{font-weight:700;color:var(--ink);margin-top:9px}
 #p05 aside a.lv2{padding-left:20px;font-size:12.8px;color:var(--muted)}
 #p05 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:18px;box-shadow:0 1px 2px rgba(20,35,60,.04),0 8px 22px rgba(20,35,60,.05)}
 #p05 .card>h2{margin:0 0 6px;font-size:20px;display:flex;align-items:center;gap:10px;scroll-margin-top:20px}
-#p05 .card>h2 .no{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700}
-#p05 .card h3{font-size:15.6px;margin:18px 0 8px;padding-left:9px;border-left:3px solid #cfe0ff}
+#p05 .card>h2 .no{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fffdf9;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700}
+#p05 .card h3{font-size:15.6px;margin:18px 0 8px;padding-left:9px;border-left:3px solid #ddd2c2}
 #p05 .card h3:first-of-type{margin-top:10px}
 #p05 .meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
-#p05 .meta span{font-size:12.5px;background:#f3f6fc;border:1px solid var(--line);border-radius:7px;padding:3px 9px;color:var(--ink2)}
+#p05 .meta span{font-size:12.5px;background:#f4f1e9;border:1px solid var(--line);border-radius:7px;padding:3px 9px;color:var(--ink2)}
 #p05 .meta b{color:var(--brand)}
-#p05 .rule{border-left:3px solid var(--brand);background:#fafbff;border-radius:0 9px 9px 0;padding:11px 15px;margin:11px 0}
+#p05 .rule{border-left:3px solid var(--brand);background:#faf7f1;border-radius:0 9px 9px 0;padding:11px 15px;margin:11px 0}
 #p05 .rule .rt{font-weight:700;font-size:14.4px;color:var(--brand);margin-bottom:3px}
-#p05 .rule.t{border-left-color:var(--teal);background:#f7fcfb}
+#p05 .rule.t{border-left-color:var(--teal);background:#f8f3e8}
 #p05 .rule.t .rt{color:var(--teal)}
-#p05 .ex{margin:8px 0;padding-left:11px;border-left:2px dotted #d7deeb;font-size:14.3px;color:var(--ink2)}
-#p05 .ex .en{font-family:Georgia,"Times New Roman",serif;color:#16233c;font-size:14.8px}
+#p05 .ex{margin:8px 0;padding-left:11px;border-left:2px dotted #e0d8c9;font-size:14.3px;color:var(--ink2)}
+#p05 .ex .en{font-family:Georgia,"Times New Roman",serif;color:#3f3f3f;font-size:14.8px}
 #p05 .ex .cn{display:block;color:var(--muted);font-size:13.2px}
-#p05 .tip{background:var(--wsoft);border:1px solid #f6e3bb;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#6b4a10}
+#p05 .tip{background:var(--wsoft);border:1px solid #e3cfa4;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7a5a14}
 #p05 .tip b{color:var(--warn)}
-#p05 .warn{background:var(--rsoft);border:1px solid #f5cfc9;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#8c2f22}
+#p05 .warn{background:var(--rsoft);border:1px solid #e8c9c6;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7c211f}
 #p05 .warn b{color:var(--red)}
-#p05 .ok{background:var(--tsoft);border:1px solid #bfe6df;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#0a5f54}
-#p05 table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.8px;background:#fff}
+#p05 .ok{background:var(--tsoft);border:1px solid #ddc9a2;border-radius:9px;padding:10px 14px;margin:12px 0;font-size:14px;color:#7d5f33}
+#p05 table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.8px;background:#fffdf9}
 #p05 th,#p05 td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
-#p05 th{background:#f4f7fd;font-weight:700;font-size:13.2px;color:#2a3a56}
-#p05 tbody tr:nth-child(even){background:#fbfcfe}
-#p05 td.en,#p05 th.en{font-family:Georgia,"Times New Roman",serif;color:#16233c}
-#p05 td.c{text-align:center;font-weight:700;color:#2a3a56}
-#p05 .mono{font-family:Consolas,Menlo,monospace;font-size:13.4px;color:#1a4f9c;background:#f1f6ff;border-radius:4px;padding:1px 5px}
+#p05 th{background:#f4f1e9;font-weight:700;font-size:13.2px;color:#4a4a4a}
+#p05 tbody tr:nth-child(even){background:#fffdf9}
+#p05 td.en,#p05 th.en{font-family:Georgia,"Times New Roman",serif;color:#3f3f3f}
+#p05 td.c{text-align:center;font-weight:700;color:#4a4a4a}
+#p05 .mono{font-family:Consolas,Menlo,monospace;font-size:13.4px;color:#5e1817;background:#f4f1e9;border-radius:4px;padding:1px 5px}
 #p05 .steps{counter-reset:s;list-style:none;padding:0;margin:10px 0}
-#p05 .steps li{counter-increment:s;position:relative;padding:6px 0 6px 34px;border-bottom:1px dashed #eef1f7}
+#p05 .steps li{counter-increment:s;position:relative;padding:6px 0 6px 34px;border-bottom:1px dashed #f0ebdf}
 #p05 .steps li:last-child{border-bottom:0}
 #p05 .steps li::before{content:counter(s);position:absolute;left:0;top:6px;width:22px;height:22px;border-radius:50%;background:var(--bsoft);color:var(--brand);font-size:12.5px;font-weight:700;display:flex;align-items:center;justify-content:center}
 #p05 ul,#p05 ol{margin:8px 0;padding-left:22px}
 #p05 li{margin:4px 0}
-#p05 .src{font-size:12.4px;color:#8b96a8;margin-top:6px}
-#p05 .ans{border-left:3px solid var(--teal);background:#f7fcfb;border-radius:0 9px 9px 0;padding:10px 14px;margin:9px 0;font-size:14px}
+#p05 .src{font-size:12.4px;color:#707070;margin-top:6px}
+#p05 .ans{border-left:3px solid var(--teal);background:#f8f3e8;border-radius:0 9px 9px 0;padding:10px 14px;margin:9px 0;font-size:14px}
 #p05 .ans b{color:var(--teal)}
 #p05 footer{max-width:1120px;margin:0 auto;padding:0 30px 50px;color:var(--muted);font-size:12.6px}
 @media(max-width:900px){
 #p05 .wrap{grid-template-columns:1fr;padding:16px}
-#p05 aside{position:static;max-height:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px}
+#p05 aside{position:static;max-height:none;background:#fffdf9;border:1px solid var(--line);border-radius:12px;padding:10px}
 #p05 .hero{padding:24px 16px}
 #p05 h1{font-size:21px}
 #p05 .card{padding:16px 14px}
@@ -524,6 +524,140 @@ body.dense .panel .card h4{margin:14px 0 6px}
 #p05 .card{box-shadow:none;border:0;padding:0 0 10pt}
 #p05 .hero{background:none;border:0;padding:0 0 10pt}
 }
+
+/* ============================================================
+   教材版覆盖层 —— 纸感、双色油墨、宋体正文
+   ============================================================ */
+:root{
+  --serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --en:Georgia,"Times New Roman",serif;
+}
+html,body{background:var(--bg)}
+body{
+  font-family:var(--serif);
+  background-image:
+    radial-gradient(circle at 18% 8%, rgba(193,146,44,.055), transparent 42%),
+    radial-gradient(circle at 86% 74%, rgba(29,62,110,.042), transparent 48%);
+}
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:.42;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='140' height='140' filter='url(%23n)' opacity='0.15'/></svg>");
+  mix-blend-mode:multiply;
+}
+.topbar,.panel,.wrap{position:relative; z-index:1}
+.topbar{background:rgba(250,246,236,.95) !important; border-bottom:1px solid var(--line) !important}
+
+/* 圆角归简、阴影取消 */
+.card,.tile,.tip,.warnbox,.formula,.lesson,.exam,.essay,.rule,
+.tag,.kicker,.toc a,.tab,.btn,.three>div,.two>div,.chips span,.wt span{
+  border-radius:2px !important;
+}
+.card,.tile,.tip,.warnbox,.formula,.lesson,.exam,.essay,.rule,
+.tag,.kicker,.tab,.btn,.three>div,.two>div{
+  box-shadow:none !important;
+}
+.panel .card{background:var(--card) !important; border:1px solid var(--line) !important}
+
+/* 字体 */
+.panel, .panel p, .panel li, .panel td, .panel b, .panel strong,
+.panel h1, .panel h2, .panel h3, .panel h4, .panel div{font-family:var(--serif)}
+.panel code, .panel .mono, .panel .en{font-family:var(--en)}
+.brand, .tab, .kicker, .tag, .meta, .panel aside, .panel .pagefoot,
+.tb-hint, .chips span, .plate figcaption, .hw, .hw *{font-family:var(--sans)}
+.panel aside a{font-family:var(--sans)}
+
+/* 标题 */
+.panel h1{font-weight:700; letter-spacing:.03em; color:var(--brand)}
+.panel h2{font-weight:700; letter-spacing:.01em; color:var(--brand);
+  border-bottom:1px solid var(--line); padding-bottom:9px}
+.panel h3{font-weight:700; letter-spacing:.01em; color:var(--ink)}
+.panel h2 .no, .panel h2 .num{color:var(--red)}
+
+/* 表格 */
+.panel table{border-collapse:collapse; border-top:1.5px solid var(--ink); border-bottom:1.5px solid var(--ink)}
+.panel thead th{font-family:var(--sans); font-size:11.5px; letter-spacing:.1em;
+  color:var(--brand); border-bottom:1px solid var(--ink); background:transparent !important}
+.panel tbody td{border-bottom:1px solid var(--line)}
+.panel tbody tr:hover{background:#f8f4ea !important}
+.panel tbody tr:last-child td{border-bottom:none}
+
+/* hero */
+#p00 .hero{background:linear-gradient(160deg,#f8f2e0 0%,#f0ebdf 58%,#f7f5f0 100%) !important;
+  border-bottom:1px solid var(--line) !important}
+#p00 .hero-in{display:grid; grid-template-columns:minmax(0,1fr) 196px; gap:32px; align-items:center}
+#p00 .hero-fig{border:1px solid var(--line); background:#fffdf9; padding:8px; margin:0}
+#p00 .hero-fig img{display:block; width:100%; height:auto; mix-blend-mode:multiply}
+@media(max-width:720px){
+  #p00 .hero-in{grid-template-columns:1fr}
+  #p00 .hero-fig{display:none}
+}
+
+.panel code{background:var(--bsoft); color:var(--brand); border:1px solid var(--line)}
+
+/* 图版 */
+.plate{margin:24px 0; border:1px solid var(--line); background:#fffdf9; padding:10px}
+.plate img{display:block; width:100%; height:auto; mix-blend-mode:multiply}
+.plate figcaption{font-size:11.5px; color:var(--muted); padding-top:9px;
+  display:flex; gap:9px; align-items:baseline; line-height:1.7}
+.plate figcaption .fg{color:var(--red); font-weight:700; letter-spacing:.06em; flex:0 0 auto}
+
+/* 作业题 */
+.hw{
+  margin:20px 0 6px; border:1px solid var(--line); background:#faf6ec;
+  border-left:3px solid #9a7646;
+}
+.hw-head{
+  display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+  padding:8px 14px; border-bottom:1px dashed var(--line);
+  font-size:11px; letter-spacing:.18em; color:#8a6a2c; font-weight:700; text-transform:uppercase;
+}
+.hw-head .hw-n{font-family:var(--en); letter-spacing:0; color:var(--muted); font-weight:400; text-transform:none}
+.hw-body{padding:12px 15px 14px}
+.hw-q{font-size:14.5px; line-height:1.95; margin:0 0 9px}
+.hw-q .no{font-family:var(--en); color:#8a6a2c; font-weight:700; margin-right:6px}
+.hw-opts{list-style:none; margin:0; padding:0; counter-reset:hwc}
+.hw-opts li{
+  font-family:var(--en); font-size:14px; line-height:1.85; padding:3px 0 3px 26px;
+  position:relative; color:var(--ink2); cursor:pointer; transition:color .12s;
+  -webkit-user-select:none; user-select:none;
+}
+.hw-opts li::before{
+  counter-increment:hwc; content:counter(hwc,upper-alpha); position:absolute; left:6px;
+  font-size:12px; color:var(--muted);
+}
+.hw-opts li:hover{color:var(--brand)}
+.hw.revealed .hw-opts li{cursor:default}
+.hw-opts li.ok{color:var(--teal); font-weight:700}
+.hw-opts li.ok::after{content:" ✓"; font-family:var(--sans); font-size:12px}
+.hw-opts li.no{color:var(--red); text-decoration:line-through}
+.hw-opts li.no::after{content:" ✗"; font-family:var(--sans); font-size:12px; text-decoration:none}
+.hw-ans{
+  display:none; margin-top:10px; padding-top:9px; border-top:1px dashed var(--line);
+  font-size:13.5px; line-height:1.85; color:var(--ink2);
+}
+.hw.revealed .hw-ans{display:block}
+.hw-ans .k{color:var(--teal); font-weight:700; margin-right:6px}
+
+@media(max-width:760px){
+  .panel h1{font-size:23px}
+  .panel h2{font-size:18px}
+  .hw-q{font-size:14px}
+}
+
+
+/* —— 故宫式红色层次：章节线、表头 —— */
+.panel h2{position:relative; padding-bottom:10px; border-bottom:1px solid var(--line)}
+.panel h2::after{
+  content:""; position:absolute; left:0; bottom:-1px; width:58px; height:2px; background:var(--red);
+}
+.panel thead th{color:var(--brand) !important}
+.panel h4{color:var(--brand)}
+/* 封面标题：宫墙红 */
+.hero h1{color:var(--brand)}
+/* 目录当前项 / 链接：朱红 */
+.panel a{color:var(--brand)}
+.panel a:hover{color:var(--red)}
 </style>
 </head>
 <body>
@@ -544,7 +678,7 @@ body.dense .panel .card h4{margin:14px 0 6px}
 </nav>
 
 <section class="panel" id="p00" role="tabpanel" aria-label="总纲">
-<header class="hero"><div class="hero-in">
+<header class="hero"><div class="hero-in"><div class="hero-text">
   <span class="kicker">课程导学 · 26 年 10 月考期 · 00015 / 13000 通用</span>
   <h1>自考英语（二）· 专升本英语<br>资料整理总纲与学习路径</h1>
   <p class="sub">把整个课程文件夹里的 <b>68 份文档</b>按种类归成 5 个教程，顺序按文件夹命名排。本页是入口：先给学习路径，再给资料索引（哪份文件归到哪个教程），最后给考试结构与分数策略。</p>
@@ -554,6 +688,11 @@ body.dense .panel .card h4{margin:14px 0 6px}
     <span>真题：<b>19 次</b>（17.04—26.04）</span>
     <span>排除：<b>视频 / 官方教材 / 赠送卷</b></span>
   </div>
+</div>
+  <figure class="hero-fig">
+    <img src="img/study.jpg" alt="伏案读书的旧版画">
+    <figcaption>旧课本插画</figcaption>
+  </figure>
 </div></header>
 
 <div class="wrap">
@@ -601,7 +740,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
       <div class="f">来源：文件夹 (5)(8)(9)(10)(11)(12)(13)</div>
     </a>
   </div>
-</div>
+<div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">01 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>五个教程的排列顺序，依据的是什么？</p>
+      <ul class="hw-opts"><li>文件夹命名编号</li><li>考试题型的分值高低</li><li>学习难度</li><li>讲义页数</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>文件夹本身已按「导学→语法→冲刺→真题→单词→题型→写作」编号，教程照这个顺序搭。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="path">
   <h2><span class="no">1</span>官方学习路径：导学怎么说，就怎么排</h2>
@@ -628,7 +775,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     </tbody>
   </table>
   <div class="warn"><b>最容易走错的一步：</b>把 60% 的时间花在背单词上。导学把单词放在第一阶段，是因为语法课要读例句；但单词阶段的合理上限是 <b>2—3 周</b>，之后必须进语法和题型，剩下的词在真题里补。</div>
-</div>
+<div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">02 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>《课程导学》给出的学习顺序，第一步是什么？</p>
+      <ul class="hw-opts"><li>语法扫盲直播课</li><li>单词扫盲课</li><li>真题讲解</li><li>短文写作</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>顺序为：单词扫盲课 → 单词 → 语法扫盲直播课 → 真题讲解 → 短文写作 → 考前冲刺。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="idx">
   <h2><span class="no">2</span>资料索引：每份文件归到哪个教程</h2>
@@ -668,7 +823,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     </tbody>
   </table>
   <div class="ok"><b>关于重复文件：</b>整理过程中做了 MD5 比对，除上册 PDF 的四份副本外，还有《2610 语法扫盲课第六次课.pdf》与《..._0804140448.pdf》两份内容完全一致，只取其一。</div>
-</div>
+<div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">03 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>课程文件夹共 68 份文档，去重后唯一的文件有多少份？</p>
+      <ul class="hw-opts"><li>58 份</li><li>66 份</li><li>64 份</li><li>68 份</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>68 份中含重复副本，去重后 64 份，全部归类完毕，没有丢文件。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="exam">
   <h2><span class="no">3</span>考试结构与分数策略</h2>
@@ -686,7 +849,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
   </table>
   <div class="tip"><b>分数结构决定策略：</b>第五、六、七部分合计 <b>60 分</b>，全靠语法规则和模板，是"练得动、提得快"的部分；第一至四部分合计 40 分，靠定位技巧与词汇量。基础薄弱时，先把这 60 分拿稳，再去抠前面的 40 分。</div>
   <div class="warn"><b>以大纲为准：</b>上表为通行设置，正式考试以当年省考试院公布的大纲为准。讲义中明确给出过的分值只有"概括段落大意 10 小题共 10 分"。</div>
-</div>
+<div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">04 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>第一部分「阅读判断」10 题，总分是多少？</p>
+      <ul class="hw-opts"><li>5 分</li><li>15 分</li><li>20 分</li><li>10 分</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>10 题 × 1 分 = 10 分，建议用时 15 分钟。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="how">
   <h2><span class="no">4</span>这套教程怎么用</h2>
@@ -701,7 +872,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     <p>这套考试的分不在"英语水平"，在<b>规则是否被练成条件反射</b>：看到空格先判词性，看到题干先找定位句，看到作文先套三段。教程的作用是把这些规则写清楚，剩下的靠做够 8—10 套真题。</p>
   </div>
   <p class="src">依据：《2610 期自考英语二、专升本课程导学.docx》、各文件夹讲义与真题。整理范围：除官方教材、赠送卷、视频外的 68 份文档（唯一 64 份）。整理于 00--整理教程。</p>
-</div>
+<div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">05 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>这套教程建议的使用顺序，第一件事做什么？</p>
+      <ul class="hw-opts"><li>先通读 03 题型方法</li><li>先背 191 个高频词</li><li>先做三套真题</li><li>先背写作模板</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>先知道卷子长什么样、每部分花多久，再去补基础，学习时才有「这知识用在哪」的感觉。</div>
+    </div>
+  </div>
+  </div>
 
 </main>
 </div>
@@ -798,7 +977,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <li>兼顾应试技巧；语法课里的单词同样要背。</li>
       </ol>
       <div class="tip"><b>一句话：</b>本课程只为自考英语服务，不适用于四六级、考研等其他考试。</div>
+    <div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">06 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>自考英语（二）有没有专门考语法的题？</p>
+      <ul class="hw-opts"><li>有，约 20 分</li><li>没有专门语法题</li><li>有，约 10 分</li><li>只在写作里间考查</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>没有专门的语法题。学语法只为两件事：读懂句子、认出词性。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s1-5">
       <h3>六个基本句型<span class="tag">骨架</span></h3>
@@ -841,7 +1028,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
       <div class="ex"><span class="en">My hometown is a large city.</span><span class="cn">我的家乡是一座大城市。</span></div>
       <div class="ex"><span class="en">She is a teacher. / Mike was nervous.</span><span class="cn">她是一名老师。/ 迈克当时很紧张。</span></div>
       <div class="tip"><b>判别口诀：</b>把 be 动词换成"＝"，句子意思基本不变，就是主系表；换成"≠"说不通，才是主谓宾。</div>
+    <div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">07 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「He likes summer.」属于哪个基本句型？</p>
+      <ul class="hw-opts"><li>主谓 SV</li><li>主系表 SVP</li><li>主谓宾 SVO</li><li>主谓宾补 SVOC</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>likes 是及物动词，后面必须跟承受者 summer，是主谓宾。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s1-gerund">
       <h3>动作能不能作主语、宾语<span class="tag">高频考点</span></h3>
@@ -858,7 +1053,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p><span class="ans">Reading</span>　每天阅读能极大充实我们的思想，它可以缓解压力、开阔眼界。</p>
         <p class="src">判断路径：句首缺主语 + 后面有谓语 improves → 动词必须变 doing。</p>
       </div>
+    <div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">08 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「____ is my favorite.」空格处该填哪个？</p>
+      <ul class="hw-opts"><li>Shop</li><li>To shop</li><li>Shoped</li><li>Shopping</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>一个动作要当主语，必须变成动名词 doing。填词补文与完形补文经常就考这一处变形。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s1-copula">
       <h3>系动词三类<span class="tag">主系表</span></h3>
@@ -878,7 +1081,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <div class="ex"><span class="en">She was angry. / She got angry.</span><span class="cn">她当时很生气。/ 她变得生气了。</span></div>
       </div>
       <div class="tip"><b>做题提示：</b>空格后面若是形容词、且前面是这些动词，优先考虑"是不是系动词结构"，别急着填副词。</div>
+    <div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">09 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「The soup ____ delicious.」该填哪个？</p>
+      <ul class="hw-opts"><li>tastes</li><li>taste</li><li>tastefully</li><li>is tasted</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>taste 是感官系动词，主语 The soup 为单数用 tastes；系动词后接形容词 delicious，不用副词。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s1-there">
       <h3>there be 句型<span class="tag">存在有</span></h3>
@@ -895,7 +1106,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p class="src">真实主语是 koalas（复数），所以用 were；sleeping 是现在分词作后置定语。</p>
       </div>
       <p class="src">注：讲义此节另附 3 张课堂板书截图（原 PDF 第 5—6 页），未转录为文字；规则以上文为准。</p>
+    <div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">10 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「There ____ some milk in the bottle.」该填哪个？</p>
+      <ul class="hw-opts"><li>are</li><li>is</li><li>have</li><li>has</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>there be 遵循就近原则：离 be 最近的 some milk 不可数，用 is。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s1-caus">
       <h3>使役动词：let / have / make / keep<span class="tag">宾补</span></h3>
@@ -916,7 +1135,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p class="q">The flight made me realize exactly how far away Australia is from home.</p>
         <p>这次航班让我真切意识到澳大利亚离家有多远。</p>
       </div>
+    <div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">11 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「Let him ____.」该填哪个？</p>
+      <ul class="hw-opts"><li>to go</li><li>going</li><li>go</li><li>went</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>使役动词 let / have / make + sb. + 动词原形，表示让某人做某事。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s1-sense">
       <h3>感官动词<span class="tag">do / doing / done</span></h3>
@@ -930,7 +1157,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         </tbody>
       </table>
       <div class="tip"><b>抓分点：</b>看到空格前的宾语和空格后的动词，先问一句"这个动作是它自己做的，还是被别人做的？"自己做的用 do/doing，被做的用 done。</div>
+    <div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">12 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「I saw her ____ the piano for the old lady.」（强调动作全过程）</p>
+      <ul class="hw-opts"><li>playing</li><li>to play</li><li>played</li><li>play</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>感官动词 + sb. + do 表动作全过程；+ doing 表动作正在进行。</div>
     </div>
+  </div>
+  </div>
   </section>
 
   <!-- ================= 第二讲 ================= -->
@@ -948,7 +1183,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
       <div class="rule"><div class="rt">定义：词性 = 语法规定的"某类单词在句中的位置"</div>
         <div class="src">必考四类：名词 n.、动词 v.、形容词 adj.、副词 adv.。判断词性不靠背词表，靠"它站在哪个位置"。</div>
       </div>
+    <div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">13 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>判断一个词的词性，靠的是什么？</p>
+      <ul class="hw-opts"><li>看它在句中的位置</li><li>背单词表</li><li>看词尾字母</li><li>看单词长短</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>词性就是语法规定的「某类单词在句中的位置」，靠位置判断，不靠背词表。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s2-r1">
       <h3>规则一　形容词修饰名词<span class="tag">形 + 名</span></h3>
@@ -961,7 +1204,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p class="q">Social media networks also play an <b>46</b> (importance) part in global advertising strategies.　→　<span class="ans">important</span></p>
         <p class="src">三题同一个模型：冠词 + 空格 + 名词 = 形容词位。注意 an 后面不能填以辅音音素开头的词（effective / important 都以元音音素起头）。</p>
       </div>
+    <div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">14 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「an ____ way to relax」（括号给 effect）该填哪个？</p>
+      <ul class="hw-opts"><li>effect</li><li>effective</li><li>effectively</li><li>effectiveness</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>空格在冠词 an 与名词 way 之间，填形容词 effective。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s2-r2">
       <h3>规则二　副词修饰动作或整个句子<span class="tag">副 + 动</span></h3>
@@ -976,7 +1227,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p class="q">You can leave them aside <b>47</b> (complete) and concentrate on something else.</p>
         <p>→ <span class="ans">completely</span>　（修饰动词短语 leave aside）</p>
       </div>
+    <div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">15 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「____, he survived.」（括号给 lucky）该填哪个？</p>
+      <ul class="hw-opts"><li>Lucky</li><li>Luck</li><li>Luckily</li><li>Unlucky</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>修饰整个句子要用副词，置于句首作评注性状语，用 Luckily。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s2-part">
       <h3>附录一　分词形容词对照表<span class="tag">-ing / -ed</span></h3>
@@ -1010,7 +1269,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p>→ <span class="ans">successful</span>；<span class="ans">satisfying</span>　（job 是物 → -ing）</p>
         <p class="q">South America is a very ____ (interest) continent.　→　<span class="ans">interesting</span></p>
       </div>
+    <div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">16 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「The news is ____.」（括号给 surprise）该填哪个？</p>
+      <ul class="hw-opts"><li>surprised</li><li>surprise</li><li>surprisingly</li><li>surprising</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>-ing 修饰物（令人……的），-ed 修饰人（感到……的）。news 是物，用 surprising。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s2-r3">
       <h3>规则三　副词也能修饰形容词、副词<span class="tag">副 + 形 / 副 + 副</span></h3>
@@ -1018,7 +1285,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
       <div class="ex"><span class="en">Many people think the mountain is <b>extremely</b> dangerous…</span><span class="cn">很多人认为这座山极其危险。（extreme → extremely，修饰 dangerous）</span></div>
       <div class="ex"><span class="en">She runs <b>really</b> fast and speaks <b>quietly</b> enough for everyone to hear <b>clearly</b>.</span><span class="cn">她跑得真快，说话声音也足够轻（quietly），让每个人都能听清（clearly）。三处都是副词：really 修 fast，quietly 修 speaks，clearly 修 hear。</span></div>
       <div class="tip"><b>三层判断：</b>空格后是形容词 → 副词；空格后是副词 → 副词；空格后是名词 → 形容词。这一条能覆盖完形补文多数空格。</div>
+    <div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">17 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「that's ____ true of the study of animals」（括号给 particular）该填哪个？</p>
+      <ul class="hw-opts"><li>particularly</li><li>particular</li><li>particularity</li><li>particulars</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>修饰形容词 true 要用副词。这是 24 年 10 月完型补文原题。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s2-r4">
       <h3>规则四　介词后面必须接名词或动名词<span class="tag">介词 + doing</span></h3>
@@ -1033,7 +1308,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p class="q">They can also promote a brand by <b>45</b> (suggest) how good a product is to other people.</p>
         <p>→ <span class="ans">suggesting</span>　（by + doing，表方式）</p>
       </div>
+    <div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">18 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「He is good at ____.」（括号给 swim）该填哪个？</p>
+      <ul class="hw-opts"><li>swim</li><li>swimming</li><li>to swim</li><li>swam</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>介词 at 后面必须接名词或动名词，动词要变成 swimming。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s2-r5">
       <h3>规则五　形容词修饰不定代词要后置<span class="tag">something + 形容词</span></h3>
@@ -1041,7 +1324,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
       <div class="ex"><span class="en">…to get a high-paying job like a doctor, dentist, lawyer or <b>something similar</b>.</span><span class="cn">……找一份像医生、牙医、律师之类的高薪工作。（2504 专升本 13000 填词补文，选 C. similar）</span></div>
       <p class="src">该题共 12 个选项，讲义原文排成四列，可读出的是 A. get　B. called　C. similar　E. medicine　F. over　G. average　I. only　J. use　K. usually 九项；第四列（D、H、L）在 PDF 里与版面重叠，未能可靠读出，未作猜测。第 35 空在 something 之后，形容词必须后置，在可读选项里只有 C. similar 合适。</p>
       <div class="ex"><span class="en">something new / nothing special / anything interesting</span><span class="cn">新事物 / 没什么特别的 / 任何有趣的事</span></div>
+    <div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">19 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>形容词修饰不定代词时，正确语序是哪个？</p>
+      <ul class="hw-opts"><li>new something</li><li>something newly</li><li>something new</li><li>new's something</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>形容词修饰 something / anything / nothing 等不定代词时必须后置。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s2-indef">
       <h3>附录二　常考不定代词<span class="tag">后置表</span></h3>
@@ -1072,7 +1363,7 @@ body.dense .panel .card h4{margin:14px 0 6px}
         </div>
       </div>
       <div class="tip"><b>配套练习（26 年 4 月填词补文）：</b>讲义要求只做 31、32、35、38、39 题。这道题的<b>官方答案已在 26 年 4 月真题解析讲义中给出</b>，一并收录如下（点开可见全文与 10 题答案）。</div>
-      <details style="margin:12px 0;background:#fbfcfe;border:1px solid var(--line);border-radius:10px;padding:12px 16px">
+      <details style="margin:12px 0;background:#fffdf7;border:1px solid var(--line);border-left:3px solid #c1922c;border-radius:2px;padding:12px 16px">
         <summary style="cursor:pointer;font-weight:700;font-size:14.4px;color:var(--brand)">展开：My Hometown and My College Town 全文与答案</summary>
         <p style="font-family:Georgia,'Times New Roman',serif;font-size:14.6px;line-height:1.9;color:#16233c">My hometown and my college town have several things in common. First, both are <b>31</b> communities. My hometown, Gridlock, has a population of only about 10,000 people. Similarly, my college town, Subnormal, <b>32</b> of about 11,000 local residents. This population rises to 15,000 people when the college students are <b>33</b> classes. Second, both are located in rural areas. Gridlock is surrounded by farmland, which is devoted <b>34</b> to growing corn and beans. Likewise, Subnormal lies in the <b>35</b> of farmland that is used to <b>36</b> pigs and cattle. Third, both contain college campuses. Gridlock is <b>37</b> to Neutron College, which is famous for its Agricultural Economics program. In the same <b>38</b>, Subnormal boasts the <b>39</b> campus of Quark College, which is well <b>40</b> for its Agricultural Engineering Department.</p>
         <p class="src">选项：A. consists　B. mainly　C. attending　D. clear　E. small　F. center　G. hardly　H. beautiful　I. raise　J. known　K. home　L. way</p>
@@ -1092,7 +1383,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
           </tbody>
         </table>
       </details>
+    <div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">20 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>下面哪个搭配是错的？</p>
+      <ul class="hw-opts"><li>something important</li><li>anything possible</li><li>nothing special</li><li>important something</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>不定代词被形容词修饰，形容词一律后置，不能前置。</div>
     </div>
+  </div>
+  </div>
   </section>
 
   <!-- ================= 第三讲 ================= -->
@@ -1160,7 +1459,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p class="q">The labor force also does not include discouraged ones who have <b>49</b> (give) up looking for work.　→　<span class="ans">given</span></p>
       </div>
       <div class="tip"><b>做题顺序：</b>①看有没有 have/has/be/情态 → ②没有就找时间状语（yesterday、in 1800 → 过去；every day、usually → 现在）→ ③都没有，就看主语单复数决定加不加 s。</div>
+    <div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">21 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「He ____ here since 2020.」（括号给 work）该填哪个？</p>
+      <ul class="hw-opts"><li>has worked</li><li>works</li><li>worked</li><li>is working</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>since 引出过去的时间点，动作持续到现在，用现在完成时 has worked。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s3-to">
       <h3>附录　to 后面接什么<span class="tag">不定式 vs 介词</span></h3>
@@ -1209,7 +1516,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         </tbody>
       </table>
       <div class="warnbox"><b>必错点：</b><span class="mono">used to do</span>（过去常常）vs <span class="mono">be used to doing</span>（习惯于）vs <span class="mono">be used to do</span>（被用来做）。看到 used to 先把三种结构过一遍。</div>
+    <div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">22 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「I'm looking forward to ____ you.」（括号给 meet）该填哪个？</p>
+      <ul class="hw-opts"><li>meet</li><li>meeting</li><li>be met</li><li>met</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>look forward to 里的 to 是介词，不是不定式符号，后面接动名词 meeting。</div>
     </div>
+  </div>
+  </div>
   </section>
 
   <!-- ================= 第四讲 ================= -->
@@ -1248,7 +1563,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p class="src">2510 13000 完型补文：一个人表达的每个观点都必须被其他人理解。</p>
       </div>
       <div class="tip"><b>识别信号：</b>空格前后出现 <b>be 动词 + by 短语</b>，或主语是"事物"而不是"人"，基本就是被动；再看时态决定 be 的形式。</div>
+    <div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">23 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「The doctor saved the person.」改成被动语态是哪个？</p>
+      <ul class="hw-opts"><li>The person saved the doctor.</li><li>The person is saved by the doctor.</li><li>The person was saved by the doctor.</li><li>The person has saved the doctor.</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>被动结构是 be + done；原句为过去时，所以是 was saved。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s4-modal">
       <h3>专题四·二　情态动词与否定词<span class="tag">后面一定跟原形</span></h3>
@@ -1270,7 +1593,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
       <div class="ex"><span class="en">I don't eat fish head.</span><span class="cn">我不吃鱼头。</span></div>
       <div class="ex"><span class="en">I couldn't continue to feel useless.</span><span class="cn">我不能再继续觉得自己毫无用处了。（2510 广东 阅读选择）</span></div>
       <div class="ex"><span class="en">They don't care if it hurts, is expensive, or is damaging in the long run.</span><span class="cn">她们不在乎这是否带来痛苦、是否昂贵，或者长期是否有害。（2510 阅读判断）</span></div>
+    <div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">24 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「They can ____ for a long time.」（括号给 sleep）该填哪个？</p>
+      <ul class="hw-opts"><li>sleeps</li><li>sleeping</li><li>slept</li><li>sleep</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>情态动词（can / could / may / must / should）后面一定跟动词原形。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s4-noun">
       <h3>专题五　名词单复数<span class="tag">六条规则</span></h3>
@@ -1299,7 +1630,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p class="q">Digital technology, in the form of smart <b>42</b> (phone)…　→　<span class="ans">phones</span></p>
       </div>
       <div class="tip"><b>可数与不可数：</b>information、knowledge、advice、furniture、equipment、news 都是不可数，看到 these / many 就要警惕——不能加 -s。</div>
+    <div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">25 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「box」的复数形式是哪个？</p>
+      <ul class="hw-opts"><li>boxes</li><li>boxs</li><li>boxies</li><li>box</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>以 -s、-x、-ch、-sh 结尾的名词，复数加 -es。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s4-cmp">
       <h3>专题六　形容词 / 副词比较级与最高级<span class="tag">变化 + 比较级 3 句型 + 最高级 3 句型</span></h3>
@@ -1357,7 +1696,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p>→ <span class="ans">greater</span>　（2510 13000，the + 比较级句型）</p>
       </div>
       <div class="warnbox"><b>两个高频坑：</b>① 比较级前可用 <span class="mono">much / far / a lot / even / still</span> 修饰，不能用 <span class="mono">very</span>；② 比较对象要一致，不能说 <span class="mono">Its costs are lower than the classroom learning</span>——严格说应比"learning 的成本"，但自考层面能认出 lower 即可。</div>
+    <div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">26 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「great」的比较级与最高级是哪个？</p>
+      <ul class="hw-opts"><li>more great / most great</li><li>greater / greatest</li><li>greatter / greattest</li><li>greater / most great</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>单音节词（及少数双音节词）加 -er / -est 构成比较级和最高级。</div>
     </div>
+  </div>
+  </div>
   </section>
 
   <!-- ================= 第五讲 ================= -->
@@ -1451,7 +1798,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p class="q">Gridlock is home to Neutron College, <b>which</b> is famous for its Agricultural Economics program.</p>
         <p>格里德洛克设有中子学院，该校以农业经济学专业见长。（2604 填词补文）</p>
       </div>
+    <div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">27 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「I like girls ____ are smart.」该填哪个？</p>
+      <ul class="hw-opts"><li>which</li><li>whom</li><li>who</li><li>what</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>先行词 girls 指人，在从句中作主语，用 who。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s6-obj">
       <h3>二、宾语从句<span class="tag">小句整体当宾语</span></h3>
@@ -1487,7 +1842,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p>科学家仍在研究这一现象背后的原理。（2604 填句补文）</p>
         <p class="src">观察：三句都符合"主句 + 引导词 + 完整小句"的宾语从句结构，宾语从句的引导词决定疑问方向（whether / what / where / when / how / whom）。</p>
       </div>
+    <div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">28 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「I don't know ____ there will be new problems.」（表「是否」）</p>
+      <ul class="hw-opts"><li>that</li><li>what</li><li>which</li><li>if</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>表达「是否」用 if 或 whether，不能用 that。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s6-subj">
       <h3>三、主语从句<span class="tag">形式主语 It</span></h3>
@@ -1506,7 +1869,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p>物美价廉的产品反而不受青睐，这是一件坏事。（2604 概括段落大意「瓶装水」原文。第二轮讲义此处录作 <span class="en">When we produce that is cheaper and better does not win</span>，把 products 写成 we produce、把 don't 写成 does not，属讲义录入错漏；讲义自己的中文译文"物美价廉的产品"也证明原词是 products，故按原文订正。）</p>
         <p class="src">讲义用这句说明"主语从句 + that 引导"的复杂结构：第一个 that 引导定语从句修饰 products，第二个 that 指代前文整件事。读时按"主干优先"抓 When products…don't win / that is bad news。</p>
       </div>
+    <div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">29 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「____ is a lie that she loves me.」该填哪个？</p>
+      <ul class="hw-opts"><li>It</li><li>That</li><li>This</li><li>There</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>真主语 that 从句太长，用 it 作形式主语占位，真主语后移。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s6-adv">
       <h3>四、状语从句<span class="tag">引导词全表</span></h3>
@@ -1544,7 +1915,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p>春天来临，它们就飞回出生地繁育后代。（2604 填句补文，时间 + 地点状语从句）</p>
       </div>
       <div class="tip"><b>阅读提速技巧：</b>句子读不动时，先把状语从句整块"括起来"跳过，只留主句主谓宾，意思立刻就出来了——这正是第一讲"把长句读短"的落地用法。</div>
+    <div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">30 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「____ it rains, we will stay at home.」（表条件）</p>
+      <ul class="hw-opts"><li>Although</li><li>If</li><li>Because</li><li>While</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>表条件用 if；although 表让步，because 表原因，while 表时间或对比。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s6-non">
       <h3>第一轮讲义里的非谓语例题（7 题）<span class="tag">doing / done / to do</span></h3>
@@ -1580,7 +1959,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p class="src">hide–hid–hidden；name→named 表"被命名为"；about 是介词 → leaving。</p>
       </div>
       <div class="tip"><b>三问定形式：</b>①它和逻辑主语是主动还是被动？②动作是先发生、同时发生、还是将要发生？③它前面是不是介词？主动 → doing，被动 → done，目的/将来 → to do。</div>
+    <div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">31 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>第一轮讲义里，非谓语形式 doing 表示什么？</p>
+      <ul class="hw-opts"><li>被动、过去</li><li>将来、目的</li><li>主动、伴随</li><li>完成、结果</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>doing 表主动、伴随；done 表被动、过去；to do 表将来、目的。自考重点只考 doing 与 done。</div>
     </div>
+  </div>
+  </div>
   </section>
 
   <!-- ================= 第七讲 ================= -->
@@ -1609,7 +1996,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
       </table>
       <div class="ex"><span class="en">I can see (谓语) a bird flying (非谓语) in the sky.</span><span class="cn">我能看到天空中正在飞的鸟。see 已是谓语，fly 只能降级成非谓语。</span></div>
       <div class="ex"><span class="en">I saw (谓语·一般过去) a man arrested (非谓语) in the street.</span><span class="cn">我看见一个在街上被逮捕的人。人被逮捕＝被动 → done。</span></div>
+    <div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">32 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>为什么英语里会出现「非谓语」这种形式？</p>
+      <ul class="hw-opts"><li>因为动词太长不便发音</li><li>因为要区分时态</li><li>因为要表示礼貌</li><li>因为一个简单句只能有一个谓语动词</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>一个简单句只能有一个谓语动词。多出来的动作必须降级成非谓语形式，这是它存在的全部理由。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s7-form">
       <h3>三种形式与它们的含义<span class="tag">判定表</span></h3>
@@ -1623,7 +2018,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
       </table>
       <div class="ex"><span class="en">I want to be a doctor.</span><span class="cn">to do 表"要去做"。</span></div>
       <div class="ex"><span class="en">Beating (beat) others is wrong.</span><span class="cn">打人是不对的。动词要当名词用，动词后加 -ing。</span></div>
+    <div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">33 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「Beating others is wrong.」里的 Beating 属于哪种形式？</p>
+      <ul class="hw-opts"><li>doing，作主语</li><li>to do，表目的</li><li>done，表被动</li><li>谓语动词</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>动词要当名词用（此处作主语），加 -ing 变成动名词。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s7-noun">
       <h3>一、作名词：充当主语或宾语<span class="tag">动名词</span></h3>
@@ -1631,7 +2034,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
       <div class="ex"><span class="en">I like swimming.</span><span class="cn">我喜欢游泳。（swimming 作宾语）</span></div>
       <div class="ex"><span class="en">Beating others is wrong.</span><span class="cn">打人是不对的。（beating others 作主语）</span></div>
       <div class="tip"><b>落笔判断：</b>空格在句首、后面还有谓语 → 填 doing；空格在及物动词或介词后 → 填 doing。</div>
+    <div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">34 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>空格在句首、后面还有谓语时，通常该填什么形式？</p>
+      <ul class="hw-opts"><li>to do</li><li>doing</li><li>done</li><li>动词原形</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>句首作主语，或在及物动词、介词后作宾语，都填 doing。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s7-adj">
       <h3>二、作形容词：修饰名词（多数后置）<span class="tag">= 定语从句省略</span></h3>
@@ -1645,7 +2056,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
       <div class="ex"><span class="en">I can see a bird which is flying in the sky. = I can see a bird flying in the sky.</span><span class="cn">去掉 which 和 is，只剩 flying 作后置定语。</span></div>
       <div class="ex"><span class="en">I saw a man who was arrested in the street. = I saw a man arrested in the street.</span><span class="cn">去掉 who 和 was，只剩 arrested 作定语，修饰"我看见的那个人"。</span></div>
       <div class="tip"><b>一句话记法：</b>非谓语当形容词，本质就是定语从句省略——把"关系词 + be"删掉，剩下的就是非谓语。</div>
+    <div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">35 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「a bird ____ in the sky」（括号给 fly）该填哪个？</p>
+      <ul class="hw-opts"><li>fly</li><li>flown</li><li>flying</li><li>to fly</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>鸟是主动飞，用 doing 作后置定语，相当于 which is flying。</div>
     </div>
+  </div>
+  </div>
 
     <div class="card" id="s7-exam">
       <h3>第二轮讲义的 5 道真题<span class="tag">带答案</span></h3>
@@ -1659,7 +2078,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
         <p class="src">逐题依据：①people 与 do 是主动 → doing；②force 与 shape 是主动 → shaping；③Someone 与 work 主动 → working；④girl 与 name 是被动（被叫做）→ named；⑤truths 与 hide 是被动（被隐藏）→ hidden（hide–hid–hidden）。</p>
       </div>
       <div class="ok"><b>两轮合计 12 题次，实际只有 7 道不同的题</b>：第一轮 7 题是 accepting / leaving / doing / shaping / working / named / hidden；第二轮的 5 题（doing / shaping / working / named / hidden）与第一轮第 3—7 题<b>完全相同</b>，是同一批真题被讲义重复使用，没有新增题目。这 5 个答案在两版里各出现一次，反过来说明 doing + done 的判定就是自考非谓语的唯一考点范围。</div>
+    <div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">36 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「It is a very important force ____ (shape) the world's weather.」该填哪个？</p>
+      <ul class="hw-opts"><li>shape</li><li>shaped</li><li>to shape</li><li>shaping</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>force 与 shape 是主动关系，用 shaping 作后置定语。这是第二轮讲义的真题。</div>
     </div>
+  </div>
+  </div>
   </section>
 
   <!-- ================= 版本对照 ================= -->
@@ -1817,7 +2244,20 @@ body.dense .panel .card h4{margin:14px 0 6px}
     </tbody>
   </table>
   <div class="ok"><b>结论：</b>这门课的单词量不是问题，<b>词形变化</b>才是问题。完型补文 15 分、填词补文 15 分，共 30 分，几乎全是"这个词该变成什么形式"。所以下面第三、四节比第二节更重要。</div>
-</div>
+
+  <figure class="plate">
+    <img src="img/oldbook.jpg" alt="1908 年拼写课本的跨页，页眉列出本课生词">
+    <figcaption><span class="fg">图 0-1</span>1908 年《The Elementary Spelling Book》跨页：页眉列生词并标重音，正文用浅显故事带出词义。这门课要的「认得 + 记得词性」，一百年前就是这么排的。</figcaption>
+  </figure>
+<div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">37 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>填词补文（十二选十）对单词的要求是什么？</p>
+      <ul class="hw-opts"><li>判断词性</li><li>只要认得即可</li><li>写出正确形式</li><li>会逐词翻译</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>填词补文要求判断词性（这个空该填名词还是副词），记准词性标签即可，词义可以模糊。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="layer">
   <h2><span class="no">2</span>按频率分层：先吃 191 个，再谈 1800</h2>
@@ -2029,7 +2469,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
 <span><b>value</b><i>15 · n.值/价值观</i></span>
 <span><b>which</b><i>15 · pron.哪个/那</i></span></div>
   <p class="src">数据来源：《(1)--1800 单词简约版.pdf》第 5 列频率统计。全表 1809 条（序号排到 1844，中间有缺号），其中 insect / lose / part / pound 各被重复列了一次；按 ≥15 次筛出 192 条，合并重复后共 <b>191 个不同的词</b>（part 重复在 ≥20 这一层，所以该层是 135 条 / 134 个词）。</p>
-</div>
+<div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">38 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>按频率分层中，频次 ≥ 20 次的词大约有多少条？</p>
+      <ul class="hw-opts"><li>57 条</li><li>135 条</li><li>98 条</li><li>约 1520 个</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>≥20 次共 135 条（134 个词），必须会写、会变形，几乎每年都出现。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="form">
   <h2><span class="no">3</span>词性转换：30 分就在这一节</h2>
@@ -2079,7 +2527,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
   <div class="ex"><span class="en">Social networks play an <b>important</b> part in advertising.（importance → important）</span><span class="cn">26 年 4 月 46 题：play an ____ part in 是固定搭配，形容词位置。</span></div>
   <div class="tip"><b>两份附录在哪：</b>《所有题型讲义下册：填词、完型》里有两个纯清单附录——<b>300 动词变形</b>在第 9 页起（不规则动词三态表），<b>220 组词性转换</b>在第 64 页起。两处都是扫描页，没有文字层，只能翻 PDF 对照。本页给的是可以自己推导的规则；规则 + 220 组对照，比死背 220 组更稳。</div>
   <div class="warn"><b>导学提到但文件夹里没有单独文件的词表：</b>《课程导学》的"必背单词"写的是"1800 单词 + 新增 200 单词 + 350 动词 + 固定搭配 + 常考的否定前缀后缀单词"。其中<b>新增 200 单词</b>和<b>350 动词</b>在本套资料里没有独立 PDF，只在单词扫盲课的视频与刷词库里出现；能拿到文字版的只有 1800 单词、固定搭配 504 条、否定前缀后缀三项。这一块缺口已在此说明，未凭空补写。</div>
-</div>
+<div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">39 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「inform」转成名词是哪个？</p>
+      <ul class="hw-opts"><li>informment</li><li>informance</li><li>information</li><li>informure</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>动词转名词常用后缀 -tion / -sion，inform → information。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="neg">
   <h2><span class="no">4</span>否定前缀与后缀：一个词变出反义</h2>
@@ -2100,7 +2556,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     </tbody>
   </table>
   <div class="tip"><b>讲义原文：</b>《常考的否定前缀后缀单词.doc》整份是<b>图片截图</b>，没有文字层，无法直接转成文字表格。上面的表是按同一考点体系整理的通行版本，词形规律与讲义一致；要逐条对照原图，打开该 doc 即可。</div>
-</div>
+<div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">40 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>给单词加否定前缀 un- 之后，词性会怎样变化？</p>
+      <ul class="hw-opts"><li>变成名词</li><li>变成副词</li><li>变成动词</li><li>不改变词性，只改变意思</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>un- 只改变意思（变反义），不改变词性，所以 un- 后面仍然是形容词或动词。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="coll">
   <h2><span class="no">5</span>固定搭配：504 条里最该先记的</h2>
@@ -2166,7 +2630,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
   </table>
   <p class="src">完整 504 条见《(7)--自考英语-单词（2000高频单词）》文件夹内的《自考英语二固定搭配.pdf》，按序号 1—504 排列，可直接打印。<b>本页四张表是从 504 条里按场景挑出来的，另补了 12 条通用搭配</b>——figure out、look into、work out、be faced with、be known for、play an important role in、be beneficial to、from my perspective、as a matter of fact、there is no doubt that、first and foremost、last but not least。这 12 条不在 504 条里（504 条原文只有 from a…perspective，且没有 be faced with），是写作和 2604 完型补文实际用到的，标注在此以免与原表混淆。</p>
   <div class="tip"><b>用法提醒：</b>504 条按序号 1—504 连续编号、没有缺号，但<b>同一条常在不同位置出现两次</b>，已核到的有：be used to doing（176）与 be/get used to doing（468）、look forward to（79）与 look forward to（319）、pay attention to（90）与 pay attention to doing（492）、devote to doing（215）与 be devoted to doing（463）、devote oneself to doing（471）、devote sth to doing（472）。按"一个意思只记一条"处理，实际要背的约 470 条上下。</div>
-</div>
+<div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">41 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「account for」的意思是哪个？</p>
+      <ul class="hw-opts"><li>占（比例）；解释</li><li>照顾；照料</li><li>计算总数</li><li>对……负责</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>account for = 占（比例）／解释，属最高频的「动词 + 介词」搭配。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="plan">
   <h2><span class="no">6</span>刷词计划：文件夹怎么用</h2>
@@ -2184,7 +2656,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     </tbody>
   </table>
   <div class="tip"><b>导学原话的顺序是：</b>单词扫盲课 → 单词 → 语法扫盲 → 真题讲解 → 短文写作 → 冲刺。单词放在语法前面，是因为语法课要读例句，词不认识就上不下去。建议给单词阶段<b>最多 3 周</b>，然后必须进语法，不要卡在背单词上原地转。</div>
-</div>
+<div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">42 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>刷词库（Word List 01—14）建议怎么用？</p>
+      <ul class="hw-opts"><li>一口气背完 14 份</li><li>每天 1 个 List</li><li>只在考前一周看</li><li>只背 11—14</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>每天 1 个 List，14 天一轮，比集中突击更符合记忆规律。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="pit">
   <h2><span class="no">7</span>易错清单</h2>
@@ -2198,7 +2678,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
   </ul>
   <p class="src">依据：《2610 期课程导学》《(1)--1800 单词简约版.pdf》《自考英语二固定搭配.pdf》《常考的否定前缀后缀单词.doc》，以及 26 年 4 月完型补文真题解析。整理于 00--整理教程 / 02 词汇教程。</p>
   <p class="src">返回 <a href="#p00">教程总纲</a>　｜　<a href="#p01">01 语法</a>　｜　<a href="#p03">03 题型方法</a>　｜　<a href="#p04">04 写作</a>　｜　<a href="#p05">05 真题</a></p>
-</div>
+<div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">43 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>下面哪个词是形容词，而不是副词？</p>
+      <ul class="hw-opts"><li>carefully</li><li>quickly</li><li>friendly</li><li>happily</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>friendly、lovely、likely、lonely 都是形容词；副词形式分别是 in a friendly way / in a lovely way / probably / alone。</div>
+    </div>
+  </div>
+  </div>
 
 </main>
 </div>
@@ -2250,7 +2738,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
   </table>
   <div class="tip"><b>分数结构决定策略：</b>第五、六、七部分合计 <b>60 分</b>，全靠语法规则与模板，是"练得动、提得快"的部分；第一至四部分合计 40 分，靠定位技巧。基础薄弱时，先把 60 分拿稳。</div>
   <div class="warn"><b>注意：</b>题量与分值为常考版本的通行设置，正式考试以当年省考试院公布的大纲为准；讲义中明确给出的分值为：概括段落大意 10 小题共 10 分。</div>
-</div>
+<div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">44 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>全卷共几部分、满分多少、及格线多少？</p>
+      <ul class="hw-opts"><li>6 部分 / 100 分 / 60 分</li><li>7 部分 / 120 分 / 72 分</li><li>5 部分 / 100 分 / 60 分</li><li>7 部分 / 100 分 / 60 分</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>全卷 7 部分、100 分，及格 60 分。00015 与 13000 的教材大纲一致，真题可混用。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="t1">
   <h2><span class="no">1</span>阅读判断</h2>
@@ -2283,7 +2779,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
   <div class="ex"><span class="en">The British called their coffee houses "penny universities", because that was the price for the coffee...</span><span class="cn">2504 第 8 题定位句，题干 "Many coffee houses were opened in British universities." → 原文的 "universities" 是外号，不是真的大学里开店，选 C。</span></div>
   <p class="src">注：上三段标出的 A／B／C 是按定位句推的，方法讲义本身未附答案；2404 第 1 题、2504 第 8 题属"原文没提"型，推成 C 的依据是定位句里既没有肯定也没有否定的信息。</p>
   <div class="tip"><b>做题顺序：</b>①读题干圈定位词（大写、数字、专有名词）→ ②回原文找同一句 → ③只比这一句，不联想、不推理、不补充常识。讲义提醒：个别题 B / C 确实容易混，最多一两道，别纠缠。</div>
-</div>
+<div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">45 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>阅读判断中 Not Given（C）的判断标准是什么？</p>
+      <ul class="hw-opts"><li>题干与定位句没有直接关系</li><li>题干与定位句矛盾</li><li>题干与定位句一致</li><li>原文里没出现这个词</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>A 一致、B 矛盾、C 没有直接关系。C 最容易错在「靠常识脑补」。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="t2">
   <h2><span class="no">2</span>阅读选择</h2>
@@ -2320,7 +2824,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     </tbody>
   </table>
   <div class="ex"><span class="en">Unlike other archaeologists, Eva-Maria Geigl studied DNA instead of bones.</span><span class="cn">2504 第 12 题：问 "How does Geigl study the spread of cats?" → instead of bones 说明她不看骨头，答案 "By testing their DNA"。</span></div>
-</div>
+<div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">46 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>阅读选择里，定位词的优先级最高的是哪一类？</p>
+      <ul class="hw-opts"><li>动词和名词</li><li>大写、数字、特殊符号</li><li>形容词</li><li>代词</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>优先级：大写、数字、特殊符号 ＞ 不认识的词、比较级最高级 ＞ 动词和名词。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="t3">
   <h2><span class="no">3</span>概括段落大意（16—20 题）</h2>
@@ -2341,7 +2853,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
       <tr><td class="en">First … Second … Finally</td><td>概括性的总起句</td></tr>
     </tbody>
   </table>
-</div>
+<div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">47 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>概括段落大意时，段落主题句大约有多少比例在段首第一句？</p>
+      <ul class="hw-opts"><li>约 50%</li><li>约 90%</li><li>约 70%</li><li>约 30%</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>约 70% 在段首第一句，约 20% 在段末（常由 therefore / thus / in short 引出）。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="t4">
   <h2><span class="no">4</span>补全句子（21—25 题）</h2>
@@ -2361,7 +2881,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
   <h3>Step 2—3　划定位词，回原文</h3>
   <p>从 5 个不完整句子里圈出：<b>专有名词、数字、年份、带引号的词、独特名词</b>——这类词在原文里几乎不改写法，是最好的钩子。答案基本都是原文的同义改写，定位到了就等于做对一半。</p>
   <div class="tip"><b>顺序原则：</b>5 个题基本按段落顺序出题；很多题光靠语法就能先排除 2—3 个选项。</div>
-</div>
+<div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">48 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>补全句子（21—25 题）最省时间的一招是什么？</p>
+      <ul class="hw-opts"><li>先通读全文</li><li>先看分值</li><li>凭语感直接选</li><li>先用语法筛掉一半选项</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>用语法特征（如 to 后接原形、主语三单则谓语加 -s）先筛掉一半，是最省时间的动作。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="t5">
   <h2><span class="no">5</span>填句补文（六选五）</h2>
@@ -2385,7 +2913,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
       <tr><td><b>③ 逻辑词</b></td><td>转折：<span class="mono">but, however, yet, while, whereas, on the contrary, in contrast, instead</span><br>因果：<span class="mono">because, since, as, for / so, therefore, thus, hence, as a result / so that, in order that</span><br>并列递进：<span class="mono">and, or, as well as, both…and, either…or, neither…nor / besides, also, moreover, furthermore, what's more</span><br>让步：<span class="mono">although, though, even though, even if, in spite of, despite</span></td></tr>
     </tbody>
   </table>
-</div>
+<div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">49 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>填句补文（六选五）的本质考什么？</p>
+      <ul class="hw-opts"><li>上下句的逻辑衔接</li><li>词汇量大小</li><li>语法变形</li><li>英汉翻译</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>考的是上下句的逻辑衔接，要划出逻辑词与代词（they / this / these 等）。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="t6">
   <h2><span class="no">6</span>填词补文（十二选十）</h2>
@@ -2433,7 +2969,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     <li>空 + 介词，空很可能是动词（<span class="mono">bring up / look up</span>）。</li>
     <li><span class="mono">there be</span> + 名词/名词短语。</li>
   </ol>
-</div>
+<div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">50 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>填词补文（十二选十）的本质是什么？</p>
+      <ul class="hw-opts"><li>纯语法变形</li><li>词性判断 + 词义匹配</li><li>纯词汇量</li><li>阅读理解</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>先用词性判断缩小范围，再做词义匹配。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="t7">
   <h2><span class="no">7</span>完型补文（给词变形）</h2>
@@ -2521,7 +3065,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     </tbody>
   </table>
   <div class="ok"><b>这套题的启示：</b>10 个空里，7 个是"词性一判就出来"（42、44、45、46、47、48、49），2 个靠时态（41、43），1 个靠固定搭配（50）。词性判断训练到位，这 15 分可以稳拿 10—12 分。</div>
-</div>
+<div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">51 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>完型补文（给词变形）的本质是什么？</p>
+      <ul class="hw-opts"><li>词义辨析</li><li>逻辑衔接</li><li>语法变形</li><li>阅读速度</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>本质是语法变形：三单、复数、时态、词性转换。且大量出自官方教材课后练习。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="t8">
   <h2><span class="no">8</span>短文写作</h2>
@@ -2534,7 +3086,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     <li><b>留 3 分钟查三样</b>：主谓一致、名词单复数、时态统一。</li>
   </ol>
   <div class="tip"><b>不要背整篇：</b>讲义明确说"不要背文章，你们也没时间背，背万能句子和模板，分析作文结构即可"。</div>
-</div>
+<div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">52 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>短文写作中，题目给的 bullet（要点）该怎么处理？</p>
+      <ul class="hw-opts"><li>合并成一段写</li><li>只写第一个要点</li><li>全部塞进结尾</li><li>一段一个要点，缺一个直接掉档</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>bullet 就是评分点，一段一个，缺一个直接掉档。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="book">
   <h2><span class="no">▤</span>本类对应讲义索引</h2>
@@ -2553,7 +3113,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     </tbody>
   </table>
   <p class="src">补充讲义：4--冲刺\讲义[3]—[7]（教材典型例题 + 拔高完型 1—15 篇）、讲义[11]—[18]（第四次课作业 4—20 篇）、讲义[9]（作文作业）。</p>
-</div>
+<div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">53 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>题型方法主要来自哪个文件夹的冲刺讲义？</p>
+      <ul class="hw-opts"><li>冲刺六讲讲义</li><li>语法第一轮</li><li>单词扫盲</li><li>写作 5.0 版</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>题型方法出自「(4)--冲刺六讲」的讲义，按题型分册。</div>
+    </div>
+  </div>
+  </div>
 
 </main>
 </div>
@@ -2643,7 +3211,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
   <div class="rule t"><div class="rt">铁律二：不背整篇，只背句套</div>
     <p>讲义原话：<b>"不要背文章，你们也没时间背，背万能句子和模板，分析这些作文结构即可"</b>。整篇背会串题——把"我的梦想"背下来，考"节约用电"时反而写不出来。句套可以拆开重组。</p>
   </div>
-</div>
+<div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">54 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>26 次写作真题里，写作要点永远只有几个？</p>
+      <ul class="hw-opts"><li>一个</li><li>两个</li><li>三个</li><li>不固定</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>题目一直在换，但写作要点永远只有两个：是什么 + 为什么／怎么做。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="tpl">
   <h2><span class="no">2</span>两个万能模板（5.0 版 70 分版）</h2>
@@ -2732,7 +3308,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     <p class="src">题目要求以谁署名就写谁（Li Ke / Li Hua），两个名字别混。</p>
   </div>
   <div class="tip"><b>征文模板与写信模板的唯一区别：</b>征文第一段是"现象 + 重要性 + 我的观点"，写信第一段是"写信目的"。第二段、第三段的句套两边通用——这也是为什么只背一套句库就够写两种体裁。</div>
-</div>
+<div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">55 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>征文模板固定为几段？</p>
+      <ul class="hw-opts"><li>2 段</li><li>4 段</li><li>3 段</li><li>5 段</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>3 段：第一段 2—4 句（引入 + 观点），第二段 6 句左右（三个理由），第三段 1—2 句（总结）。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="bank">
   <h2><span class="no">3</span>万能句库：填在模板空里的内容</h2>
@@ -2768,7 +3352,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     </tbody>
   </table>
   <p class="src">依据：《万能结构句.doc》（文件夹 14）与《讲义[8]--2610 期第三次冲刺课作文.pdf》。</p>
-</div>
+<div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">56 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>「spend 时间/金钱 doing sth」这个句型用来写什么？</p>
+      <ul class="hw-opts"><li>我的观点</li><li>我的建议</li><li>我的过去</li><li>我平时做什么</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>spend 时间/金钱 doing sth 用来写「我平时做什么」，是四个结构句之一。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="banks">
   <h2><span class="no">4</span>5.0 版讲义的三套句库（章节全录）</h2>
@@ -2888,7 +3480,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
   </div>
   <div class="tip"><b>讲义另有一句提示：</b>除了 use，还可以用 buy、have、be fond of、prefer 写出"主谓宾"形式的简单句——句子短但不出错，比硬写长句安全。</div>
   <p class="src">本卡内容取自《0 基础写作讲义（5.0 版本）》P6—14（专题二、专题三），该文件为 32 页扫描件，文字由逐页识读录入。同文件夹的另一份《作文讲义（万能模板+万能句）》29 页是上一版（范文收到 2023.04），两版句库互有增删，以 5.0 版为准。</p>
-</div>
+<div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">57 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>5.0 版讲义的「黄金必背句型」共有多少条？</p>
+      <ul class="hw-opts"><li>11 条</li><li>15 条</li><li>24 条</li><li>46 条</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>黄金必背 11 条（按用途分四类）；另有分主题句型（原编号 24—69）与万能随便句 15 例。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="email">
   <h2><span class="no">5</span>邮件格式：六行框架，套进去就成型</h2>
@@ -2914,7 +3514,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     Li Ke
   </div>
   <div class="warn"><b>邮件的三个坑：</b>① 忘了署名或写错名字；② 通篇用征文模板的 Here are the reasons 开头，却没有"写信目的"句；③ 时态——邀请、建议用一般现在时和 will，别整篇过去时。</div>
-</div>
+<div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">58 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>邮件称呼「Dear Tom」后面必须加什么标点？</p>
+      <ul class="hw-opts"><li>句号</li><li>逗号</li><li>感叹号</li><li>什么都不加</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>称呼后逗号不能少。26 次真题里 6 次考邮件，格式错会直接扣分。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="topics">
   <h2><span class="no">6</span>十类押题：每个主题的第一句和理由句</h2>
@@ -2936,7 +3544,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
   </table>
   <div class="tip"><b>怎么练这十类：</b>不要每类写一整篇。每类只写<b>第一段的第 3 句（观点句）</b>和<b>第二段的三个理由句</b>，各 4 句，10 类共 40 句，一个晚上就能写完。考场上只要把 4 句填进模板，就是一篇完整作文。</div>
   <div class="ok"><b>额外押题（讲义作业部分）：</b>Volunteer Work、Lifelong Learning、Let's Save Food、An Unforgettable Experience、My Favorite Season、The Use of AI in Our Daily Life（讲义里编为例 16—21，共 6 篇带范文）。这六题的要点结构与上面十类完全同构（是什么 + 为什么/怎么做），按同一模板写。</div>
-</div>
+<div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">59 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>十类押题里，每一类保留了什么内容？</p>
+      <ul class="hw-opts"><li>完整范文</li><li>只保留题目</li><li>首句主题词 + 两个理由</li><li>只保留结尾段</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>只保留可替换内容：首句主题改写 + 两个理由句，套模板即可成篇。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="check">
   <h2><span class="no">7</span>交卷前 60 秒检查</h2>
@@ -2948,7 +3564,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     <li><b>拼写与大小写。</b>标题每个实词首字母大写；句首大写；I 永远大写。</li>
     <li><b>标题写了没有。</b>征文题给了标题就照抄标题，不要自己改。</li>
   </ol>
-</div>
+<div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">60 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>征文一般要求多少词？不足多少词很难上 20 分？</p>
+      <ul class="hw-opts"><li>80 词左右；不足 60 词</li><li>150 词左右；不足 120 词</li><li>200 词左右；不足 150 词</li><li>100 词左右；不足 80 词</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>征文一般 100 词左右；不足 80 词很难上 20 分。三段写满通常在 110—130 词。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="p04-pit">
   <h2><span class="no">8</span>扣分点清单</h2>
@@ -2962,7 +3586,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
   </ul>
   <p class="src">依据：《讲义[8]--2610 期第三次冲刺课作文.pdf》《讲义[9]--作文冲刺课作业.pdf》《万能结构句.doc》《24 年-25 年自考英语作文汇总.pdf》《0 基础写作讲义（5.0 版本）.pdf》《作文讲义（万能模板+万能句）.pdf》。其中后两份为扫描版，文字由逐页识读录入。整理于 00--整理教程 / 04 写作教程。</p>
   <p class="src">返回 <a href="#p00">教程总纲</a>　｜　<a href="#p01">01 语法</a>　｜　<a href="#p02">02 词汇</a>　｜　<a href="#p03">03 题型方法</a>　｜　<a href="#p05">05 真题</a></p>
-</div>
+<div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">61 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>下面哪一条是明确的扣分点？</p>
+      <ul class="hw-opts"><li>同一个理由说三遍</li><li>三个理由各不相同</li><li>用了具体例子</li><li>段落分明</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>三个句套后面必须跟三个不同的具体点，不能都写 it is good。</div>
+    </div>
+  </div>
+  </div>
 
 </main>
 </div>
@@ -3027,7 +3659,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     </tbody>
   </table>
   <div class="warn"><b>一个实操提醒：</b>上册 PDF 有 162 页但<b>基本是扫描图，没有文字层</b>，不能搜索、不能复制。想按年份定位，只能靠视频编号（[2] 对应 201704，依次往后，与上表考期顺序一一对应）。下册只有后半部分是文字版（12 的 P81—116 是各套译文，13 的 P89—107 是 23.04 真题与解析），前半部分的题面与精解同样是扫描页，只能看不能搜。</div>
-</div>
+<div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">62 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>本站收录的真题共几次？</p>
+      <ul class="hw-opts"><li>15 次</li><li>19 次</li><li>17 次</li><li>26 次</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>19 次（17.04—26.04）。改革前的 00015 与现在的 13000 教材大纲一致，可混着刷。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="use">
   <h2><span class="no">2</span>一套真题怎么用</h2>
@@ -3053,7 +3693,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     <li><b>错因一句。</b>用一句话写清为什么错：定位错？词性判错？搭配不熟？时间不够？——不写"粗心"，粗心不是原因。</li>
     <li><b>规律一条。</b>这套题暴露出的一条可复用规则，写进复盘表。19 套下来你会得到 19 条规则，比任何讲义都贴身。</li>
   </ol>
-</div>
+<div class="hw" data-ans="2">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">63 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>前 3 套真题该怎么用？</p>
+      <ul class="hw-opts"><li>先做再听讲解</li><li>直接跳过</li><li>先听讲解再做题</li><li>只对答案不听讲解</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>前 3 套是用来「学方法」的，先听讲解再做；从第 4 套开始才反过来，先做再听。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="demo">
   <h2><span class="no">3</span>26.04 真题示范：五种题型各留下什么</h2>
@@ -3084,7 +3732,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
   <div class="ans"><b>10 个空，8 个靠语法规则就能定，只有 2 个必须靠固定搭配。</b>三单 -s（accompanies）、复数（phones / users）、进行时（changing）、副词（easily）、介词后 doing（by suggesting）、形容词作表语（helpful）、形容词修饰名词（relevant information）都是纯规则；<b>play an important part in</b>（46 important）与 <b>be faced with</b>（50 faced）这两处，不认识搭配就写不出来。</div>
   <div class="ans"><b>搭配类：</b><span class="mono">play an important part in</span>、<span class="mono">be faced with</span>。这两个搭配不认识就写不出来，属于必须背的 30 分之内的内容。</div>
   <div class="ok"><b>这一套的启示：</b>完型补文不需要"读懂全文"。10 个空里 8 个是纯语法判断——主语、时态、词性位置，只有 2 个落点要背搭配。所以 <a href="#p01">01 语法教程</a> 的时态表和词性规则，比背单词更直接对应这 15 分。</div>
-</div>
+<div class="hw" data-ans="3">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">64 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>26.04 阅读判断 10 题里，靠定位句能直接定位的有几题？</p>
+      <ul class="hw-opts"><li>5 题</li><li>8 题</li><li>10 题</li><li>7 题</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>10 题中有 7 题能直接定位（第 1、3、4、6、7、9、10 题）。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="review">
   <h2><span class="no">4</span>复盘模板：一张表管 19 套</h2>
@@ -3098,7 +3754,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
     </tbody>
   </table>
   <div class="tip"><b>复盘的时间投入：</b>做题 1 小时，复盘至少 40 分钟。只做不复盘，等于把同一类错误练得更熟。</div>
-</div>
+<div class="hw" data-ans="0">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">65 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>复盘模板 19 行填完之后，最能暴露什么？</p>
+      <ul class="hw-opts"><li>薄弱点在哪个题型</li><li>分数高低</li><li>考试难度</li><li>复习总时长</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>19 行填完，薄弱点一目了然，比只看总分有用得多。</div>
+    </div>
+  </div>
+  </div>
 
 <div class="card" id="p05-plan">
   <h2><span class="no">5</span>真题时间表：三个月怎么排完 19 套</h2>
@@ -3115,7 +3779,15 @@ body.dense .panel .card h4{margin:14px 0 6px}
   <div class="warn"><b>导学特别提醒：</b>冲刺课前必须<b>先做 2510 和 2604 两套真题，再听课复盘</b>。这两套是冲刺课的主讲材料，没做就听，等于浪费掉最有价值的两次讲解。</div>
   <p class="src">依据：《2610 期课程导学》、《(5)--26 年 4 月自考英语真题讲解》五份解析、《(8)—(13)》各题型文件夹的视频编号与配套讲义。整理于 00--整理教程 / 05 真题教程。</p>
   <p class="src">返回 <a href="#p00">教程总纲</a>　｜　<a href="#p01">01 语法</a>　｜　<a href="#p02">02 词汇</a>　｜　<a href="#p03">03 题型方法</a>　｜　<a href="#p04">04 写作</a></p>
-</div>
+<div class="hw" data-ans="1">
+    <div class="hw-head"><span>本节作业</span><span class="hw-n">66 / 66</span></div>
+    <div class="hw-body">
+      <p class="hw-q"><span class="no">1.</span>真题时间表分两段走，第一段（第 1—4 周）做什么？</p>
+      <ul class="hw-opts"><li>整套模考</li><li>题型专练（旧题）</li><li>写作专项</li><li>集中背单词</li></ul>
+      <div class="hw-ans"><span class="k">答案与解析</span>第 1—4 周做题型专练（旧题），第 5—8 周做题型专练（新题），之后才整套模考。</div>
+    </div>
+  </div>
+  </div>
 
 </main>
 </div>
@@ -3216,6 +3888,23 @@ body.dense .panel .card h4{margin:14px 0 6px}
     history.replaceState(null, '', '#' + tabs[next].dataset.tab);
   });
 })();
+</script>
+
+<script>
+/* 作业题：点选项即判定并展开解析 */
+document.addEventListener('click', function(e){
+  var li = e.target.closest ? e.target.closest('.hw-opts li') : null;
+  if(!li) return;
+  var hw = li.closest('.hw');
+  if(!hw || hw.classList.contains('revealed')) return;
+  var ans = parseInt(hw.getAttribute('data-ans'), 10);
+  var items = hw.querySelectorAll('.hw-opts li');
+  for(var i=0;i<items.length;i++){
+    if(i === ans) items[i].classList.add('ok');
+    else if(items[i] === li) items[i].classList.add('no');
+  }
+  hw.classList.add('revealed');
+});
 </script>
 </body>
 </html>
